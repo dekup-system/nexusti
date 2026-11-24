@@ -1,2 +1,17 @@
-User-agent: *
+User-Agent: *
 Allow: /
+Disallow: /api/
+
+User-Agent: Googlebot
+User-Agent: Bingbot
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: ClaudeBot
+User-Agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+Host: https://www.nexiacore.com.br
+Sitemap: https://www.nexiacore.com.br/sitemap.xml
