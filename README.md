@@ -77,7 +77,7 @@ A página apresenta:
 ## Ajustes antes de publicar
 
 - Troque o `canonical` e o `og:url` pelo domínio final.
-- Confirme o e-mail de contato em `index.html` (`mtresdsistemas@gmail.com`).
+- Confirme o e-mail de contato em `index.html` (`suporte@m3dmultidev.com.br`).
 - O formulário envia direto para o **Web3Forms** usando a access key configurada em `index.html`; a chave é pública por natureza.
 - A página não usa analytics por padrão.
 
@@ -113,10 +113,10 @@ Configure na Vercel:
 | `R2_ACCESS_KEY_ID` | access key do R2 |
 | `R2_SECRET_ACCESS_KEY` | secret do R2 |
 | `R2_BUCKET` | `nexiacore` |
-| `R2_KEY` | `NexIA-Core-Setup-1.0.7.exe` |
+| `R2_KEY` | `NexIA-Core-Setup-1.0.8.exe` |
 
 O instalador está no bucket `nexiacore`, objeto
-`NexIA-Core-Setup-1.0.7.exe` (28,9 MB).
+`NexIA-Core-Setup-1.0.8.exe` (28,9 MB).
 
 ## Licença
 
