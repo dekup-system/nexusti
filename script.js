@@ -221,7 +221,7 @@
   const legal = {
     privacidade: {
       title: "Privacidade",
-      body: "<p>O produto NexIA Core opera localmente. Não enviamos inventário, topologia, credenciais ou achados para servidores externos.</p><p>Os dados do produto ficam no banco SQLite da própria máquina, em <code>data/</code>, e os relatórios são gerados localmente. O assistente de IA usa um modelo local via Ollama; nenhuma pergunta é enviada para a nuvem.</p><p>Este site não usa analytics. Quando você envia o formulário de contato, nome, e-mail, empresa e mensagem são usados apenas para responder à solicitação e podem transitar pela Vercel e pelo provedor de e-mail configurado.</p>",
+      body: "<p>O produto NexIA Core opera localmente. Não enviamos inventário, topologia, credenciais ou achados para servidores externos.</p><p>Os dados do produto ficam no banco SQLite da própria máquina, em <code>data/</code>, e os relatórios são gerados localmente. O assistente de IA usa um agente local com runtime interno; nenhuma pergunta é enviada para a nuvem.</p><p>Este site não usa analytics. Quando você envia o formulário de contato, nome, e-mail, empresa e mensagem são usados apenas para responder à solicitação e podem transitar pela Vercel e pelo provedor de e-mail configurado.</p>",
     },
     termos: {
       title: "Termos de uso",

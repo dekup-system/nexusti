@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NexIA Core — Descoberta, Topologia, Auditoria e Diagnóstico de Rede Local com IA</title>
-  <meta name="description" content="Software Windows 10/11 para descoberta, topologia, auditoria de postura de segurança e diagnóstico de rede em um único painel local. IA privada offline (Ollama), operação somente leitura e relatórios executivos em PDF, CSV e JSON." />
+  <meta name="description" content="Software Windows 10/11 para descoberta, topologia, auditoria de postura de segurança e diagnóstico de rede em um único painel local. IA privada offline (runtime interno), operação somente leitura e relatórios executivos em PDF, CSV e JSON." />
   <meta name="keywords" content="NexIA Core, descoberta de rede local, topologia de rede Windows, auditoria de segurança de rede, diagnóstico de rede corporativa, inventário de rede VLAN, IA local para redes, software monitoramento de rede offline, M3D Multidev" />
   <meta name="author" content="M3D Multidev" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -61,7 +61,7 @@
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
         "softwareVersion": "1.0.4",
-        "description": "Plataforma Windows para descoberta, topologia, auditoria de postura de segurança e diagnóstico de rede em painel único com IA privada local (Ollama) e relatórios executivos em PDF, CSV e JSON.",
+        "description": "Plataforma Windows para descoberta, topologia, auditoria de postura de segurança e diagnóstico de rede em painel único com IA privada local com runtime interno e relatórios executivos em PDF, CSV e JSON.",
         "url": "https://www.nexiacore.com.br/",
         "image": "https://www.nexiacore.com.br/assets/og.jpg",
         "screenshot": "https://www.nexiacore.com.br/assets/shots/dashboard-data.png",
@@ -70,7 +70,7 @@
           "Mapa de topologia e inventário de VLANs e sub-redes",
           "Auditoria de postura de segurança, serviços legados, TLS e exposição com evidências",
           "Diagnóstico de Gateway, DNS, TCP, HTTPS e traceroute",
-          "IA privada local via Ollama com fallback determinístico por regras e playbooks",
+          "IA privada local com runtime interno e fallback determinístico por regras e playbooks",
           "Relatórios executivos em PDF, CSV e JSON com operação 100% local e somente leitura"
         ],
         "offers": {
@@ -121,7 +121,7 @@
             "name": "Como funciona a IA?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Um modelo local via Ollama, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem."
+              "text": "Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem."
             }
           },
           {
@@ -222,7 +222,7 @@
           </div>
           <div class="float-card float-card--ai">
             <span class="float-card__icon"><svg class="icon"><use href="#i-ai"/></svg></span>
-            <div><strong>IA local</strong><small>Ollama · na sua máquina</small></div>
+            <div><strong>IA local</strong><small>Runtime interno · na sua máquina</small></div>
             <span class="status-dot"></span>
           </div>
           <div class="float-card float-card--safe">
@@ -359,8 +359,8 @@
           <article class="bento-card reveal">
             <span class="tag">IA</span>
             <h3>Inteligência que fica.</h3>
-            <p>Modelo local via Ollama, com fallback para regras. Sua topologia e seus achados não saem da máquina.</p>
-            <div class="chip-row"><span>Ollama</span><span>qwen2.5</span><span>offline</span></div>
+            <p>Agente local com runtime interno, com fallback para regras. Sua topologia e seus achados não saem da máquina.</p>
+            <div class="chip-row"><span>Runtime interno</span><span>qwen2.5</span><span>offline</span></div>
           </article>
 
           <article class="bento-card reveal">
@@ -468,7 +468,7 @@
           <h2>IA que explica.<br /><em>Sem sair da rede.</em></h2>
           <p>Pergunte em português: “o que é uma VLAN?”, “como corrigir SMBv1?”, “por que a internet caiu?”. O assistente usa o modelo local e o playbook do produto para responder com contexto — não com genérico.</p>
           <ul class="check-list">
-            <li><svg class="icon"><use href="#i-check"/></svg> Ollama local, com fallback determinístico por regras</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Agentes internos, com fallback determinístico por regras</li>
             <li><svg class="icon"><use href="#i-check"/></svg> Respostas com causa, evidência e comando</li>
             <li><svg class="icon"><use href="#i-check"/></svg> Nenhum dado de topologia enviado para fora</li>
           </ul>
@@ -566,7 +566,7 @@
         <div class="specs__grid">
           <div class="spec"><span>Descoberta</span><p>ARP, ICMP, DNS, SNMP e TCP. IPv4, VLANs e sub-redes; modo passivo e ativo.</p></div>
           <div class="spec"><span>Auditoria</span><p>Serviços legados, exposição, TLS e configurações de risco, com severidade e evidência.</p></div>
-          <div class="spec"><span>IA</span><p>Modelo local via Ollama, com fallback determinístico por regras e playbooks.</p></div>
+          <div class="spec"><span>IA</span><p>Runtime interno e agentes locais, com fallback determinístico por regras e playbooks.</p></div>
           <div class="spec"><span>Diagnóstico</span><p>Gateway, DNS, TCP, HTTPS, traceroute e classificação de falha de internet.</p></div>
           <div class="spec"><span>Relatórios</span><p>PDF executivo, CSV para análise e JSON para integração.</p></div>
           <div class="spec"><span>Plataforma</span><p>Windows 10/11, instalação por usuário, SQLite WAL, API local em 127.0.0.1.</p></div>
@@ -588,7 +588,7 @@
           <details open><summary>O NexIA Core precisa de internet?</summary><p>Não. A descoberta, a auditoria, a IA e a licença funcionam localmente. A internet só é necessária para baixar o instalador ou falar com o suporte.</p></details>
           <details><summary>Ele altera a configuração da rede?</summary><p>Não. O produto é somente leitura: descobre, audita e recomenda. Nenhuma alteração é aplicada automaticamente; os comandos ficam com a equipe responsável.</p></details>
           <details><summary>Qual o escopo máximo de uma varredura?</summary><p>Até /22 por execução, com limite de 4.096 hosts. Redes mais amplas são rejeitadas para evitar varreduras acidentais.</p></details>
-          <details><summary>Como funciona a IA?</summary><p>Um modelo local via Ollama, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem.</p></details>
+          <details><summary>Como funciona a IA?</summary><p>Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem.</p></details>
           <details><summary>Como funciona a licença?</summary><p>Trial de 7 dias e, depois, licença local assinada com Ed25519, vinculada à máquina. A ativação é offline: você importa o arquivo <code>.lic</code>.</p></details>
           <details><summary>Funciona em rede com VLANs e legado?</summary><p>Sim. O produto foi feito para redes heterogêneas, com VLANs, equipamentos antigos e pouca documentação. O escopo é declarado por sub-rede.</p></details>
         </div>

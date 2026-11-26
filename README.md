@@ -66,7 +66,7 @@ O `vercel.json` já define `cleanUrls` e cache longo para `/assets`.
 A página apresenta:
 
 - descoberta, topologia, auditoria de postura e diagnóstico;
-- IA local via Ollama;
+- IA local com runtime interno;
 - verificação passiva de segurança;
 - relatórios PDF/CSV/JSON;
 - limites de escopo e princípios de operação;
@@ -113,10 +113,10 @@ Configure na Vercel:
 | `R2_ACCESS_KEY_ID` | access key do R2 |
 | `R2_SECRET_ACCESS_KEY` | secret do R2 |
 | `R2_BUCKET` | `nexiacore` |
-| `R2_KEY` | `NexIA-Core-Setup-1.0.5.exe` |
+| `R2_KEY` | `NexIA-Core-Setup-1.0.7.exe` |
 
 O instalador está no bucket `nexiacore`, objeto
-`NexIA-Core-Setup-1.0.5.exe` (28,9 MB).
+`NexIA-Core-Setup-1.0.7.exe` (28,9 MB).
 
 ## Licença
 
