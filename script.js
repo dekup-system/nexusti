@@ -103,6 +103,24 @@
       text: "Checagem passiva de exposição sobre os ativos já descobertos, com evidência e recomendação para a equipe aplicar.",
       list: ["SMBv1, Telnet, RDP, SNMP e HTTP admin", "Sem exploit, força bruta ou alteração", "Relatório PDF, CSV e JSON"],
     },
+    switches: {
+      title: "NexIA Core · switches",
+      heading: "SNMP padrão. Qualquer marca.",
+      text: "Perfis SNMP v2c/v3 somente leitura leem BRIDGE-MIB e Q-BRIDGE-MIB e normalizam MAC, VLAN e porta — sem comando por fabricante.",
+      list: ["Descoberta por gateway, CIDR ou lista de IPs", "MAC → ifIndex → porta → VLAN", "Sem comunidade padrão e sem SET"],
+    },
+    rogue: {
+      title: "NexIA Core · roteador pirata",
+      heading: "Do sintoma à porta.",
+      text: "Importa pcap de DHCP/LLDP e cruza com a tabela MAC do switch para apontar o MAC candidato, a VLAN e a porta física.",
+      list: ["Cisco, Huawei, Aruba e CSV", "Confiança e evidências por candidato", "Portas com muitos MACs e loop"],
+    },
+    library: {
+      title: "NexIA Core · biblioteca",
+      heading: "Conhecimento que fica.",
+      text: "Núcleo offline embutido no instalador e no pendrive. Biblioteca ampliada opcional, assinada e verificada antes de instalar.",
+      list: ["11,4 MB de playbooks, comandos, MIBs e RFCs", "115 MB de biblioteca ampliada opcional", "Busca local com fonte e pacote"],
+    },
     route: {
       title: "NexIA Core · rota",
       heading: "O caminho até o problema.",
