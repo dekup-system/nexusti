@@ -118,8 +118,8 @@
     library: {
       title: "NexIA Core · biblioteca",
       heading: "Conhecimento que fica.",
-      text: "Núcleo offline embutido no instalador e no pendrive. Biblioteca ampliada opcional, assinada e verificada antes de instalar.",
-      list: ["11,4 MB de playbooks, comandos, MIBs e RFCs", "115 MB de biblioteca ampliada opcional", "Busca local com fonte e pacote"],
+      text: "Núcleo offline embutido no instalador e no pendrive. Biblioteca profissional opcional, assinada e verificada antes de instalar.",
+      list: ["11,4 MB de playbooks, comandos, MIBs e RFCs", "115 MB de biblioteca profissional opcional", "Busca local com fonte e pacote"],
     },
     route: {
       title: "NexIA Core · rota",

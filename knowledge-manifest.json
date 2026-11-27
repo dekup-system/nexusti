@@ -1,13 +1,13 @@
 {
   "manifest": {
     "id": "nexia-library",
-    "title": "Biblioteca ampliada NexIA Core",
+    "title": "Biblioteca profissional NexIA Core",
     "version": "2026.11.1",
     "url": "https://nexiacore.vercel.app/api/knowledge/download",
-    "sha256": "bfaa4a52c1e90a63e626aeee215dd4a85b6d168b64e5554e1395c5cd5dd7b8ad",
-    "size": 31954170,
-    "total_bytes": 120592236,
-    "files": 2142
+    "sha256": "d4abcb89bb068c47820a35056ccb8801c04d1522ffef93edbf213aea2d26d877",
+    "size": 31955025,
+    "total_bytes": 120593505,
+    "files": 2143
   },
-  "signature": "z3Zg0XuQHBzyXIBnRES1IirLZ0ta8tsOY0D0JeU4Jj3cCuG2KexeMJWHIA4eXxOlXYaE+1TfDnoO6taje8ctDQ=="
+  "signature": "fsUd0/r06pSuMngNJaTWBHHjqXbiVTRk+dfi0zz2sY+yNPhEXbqgz/VNwvtmuZmA79lFPTrLFOvW/wAUg92CCw=="
 }
