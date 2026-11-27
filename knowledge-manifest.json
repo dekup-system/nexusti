@@ -1,0 +1,13 @@
+{
+  "manifest": {
+    "id": "nexia-library",
+    "title": "Biblioteca ampliada NexIA Core",
+    "version": "2026.11.1",
+    "url": "https://nexiacore.vercel.app/api/knowledge/download",
+    "sha256": "bfaa4a52c1e90a63e626aeee215dd4a85b6d168b64e5554e1395c5cd5dd7b8ad",
+    "size": 31954170,
+    "total_bytes": 120592236,
+    "files": 2142
+  },
+  "signature": "z3Zg0XuQHBzyXIBnRES1IirLZ0ta8tsOY0D0JeU4Jj3cCuG2KexeMJWHIA4eXxOlXYaE+1TfDnoO6taje8ctDQ=="
+}
