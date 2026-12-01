@@ -109,6 +109,12 @@
       text: "Coletas passivas agendadas, linha do tempo de novos ativos, achados, gateway e postura. Alertas locais, sem enviar dados para a nuvem.",
       list: ["Intervalo de 5 minutos a 6 horas", "Novo ativo, achado, gateway e postura", "Histórico local e executar agora"],
     },
+    flows: {
+      title: "NexIA Core · fluxos",
+      heading: "Quem está falando na rede.",
+      text: "Escuta NetFlow v5 e sFlow v5 exportados pelo roteador ou switch e mostra top talkers por origem, destino, porta, protocolo e volume.",
+      list: ["NetFlow v5 e sFlow v5", "Top talkers e protocolos", "Sem consulta ativa, sem abrir porta na WAN"],
+    },
     switches: {      title: "NexIA Core · switches",
       heading: "SNMP padrão. Qualquer marca.",
       text: "Perfis SNMP v2c/v3 somente leitura leem BRIDGE-MIB e Q-BRIDGE-MIB e normalizam MAC, VLAN e porta — sem comando por fabricante.",
