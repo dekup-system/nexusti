@@ -60,7 +60,7 @@
         "alternateName": "NexIA",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
-        "softwareVersion": "1.0.18",
+        "softwareVersion": "1.0.19",
         "description": "Plataforma Windows para descoberta, topologia, auditoria de postura de segurança e diagnóstico de rede em painel único com IA privada local com runtime interno e relatórios executivos em PDF, CSV e JSON.",
         "url": "https://www.nexiacore.com.br/",
         "image": "https://www.nexiacore.com.br/assets/og.jpg",
@@ -70,6 +70,7 @@
           "Descoberta genérica de switches por SNMP v2c/v3 com BRIDGE-MIB e Q-BRIDGE-MIB: MAC → porta → VLAN",
           "Roteador pirata: correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV",
           "Núcleo offline de 11,4 MB embutido (playbooks, comandos, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs)",
+          "Monitoramento contínuo local com agendamento, histórico de mudanças e alertas de novos ativos/achados/gateway",
           "Biblioteca profissional opcional de 115 MB, assinada e verificada por SHA-256/Ed25519",
           "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB",
         ],
@@ -364,6 +365,13 @@
           </article>
 
           <article class="bento-card reveal">
+            <span class="tag">Monitoramento</span>
+            <h3>A rede não fica parada.</h3>
+            <p>Coletas agendadas comparam ativos, achados, gateway e postura. Novo dispositivo, achado crítico ou gateway trocado viram alerta local.</p>
+            <div class="chip-row"><span>agendado</span><span>histórico</span><span>alertas</span></div>
+          </article>
+
+          <article class="bento-card reveal">
             <span class="tag">Switches</span>
             <h3>Qualquer marca.<br />A mesma verdade.</h3>
             <p>SNMP v2c/v3 read-only, BRIDGE-MIB e Q-BRIDGE-MIB. Descobre switch, VLAN, MAC e porta sem comando específico de fabricante.</p>
@@ -411,6 +419,7 @@
 
         <div class="tabs" role="tablist" aria-label="Telas do produto">
           <button class="tab is-active" role="tab" aria-selected="true" data-tab="dashboard">Dashboard</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="monitor">Monitoramento</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="switches">Switches</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="rogue">Roteador pirata</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="library">Biblioteca</button>
@@ -422,6 +431,7 @@
           <div class="window window--stage">
             <div class="window__bar"><span></span><span></span><span></span><small id="stageTitle">NexIA Core · dashboard</small><i class="window__live">produto real</i></div>
             <div class="stage-slide is-active" data-panel="dashboard"><img src="assets/shots/dashboard-data.png" alt="Dashboard do NexIA Core com postura de segurança, ativos e identidade" /></div>
+            <div class="stage-slide" data-panel="monitor"><img src="assets/shots/monitor.png" alt="Monitoramento contínuo do NexIA Core com histórico e alertas" /></div>
             <div class="stage-slide" data-panel="switches"><img src="assets/shots/switches.png" alt="Descoberta de switches por SNMP v2c e v3 no NexIA Core" /></div>
             <div class="stage-slide" data-panel="rogue"><img src="assets/shots/rogue.png" alt="Tela Roteador pirata do NexIA Core com pcap e tabela MAC" /></div>
             <div class="stage-slide" data-panel="library"><img src="assets/shots/library.png" alt="Biblioteca offline e profissional do NexIA Core" /></div>
@@ -622,6 +632,7 @@
           <details><summary>Como funciona a IA?</summary><p>Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem.</p></details>
           <details><summary>O que vem embutido no instalador?</summary><p>O núcleo de conhecimento de 11,4 MB: playbooks, comandos de 16 famílias de switches, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs selecionados. Ele é instalado automaticamente também na versão de pendrive.</p></details>
           <details><summary>O que é a biblioteca profissional?</summary><p>Um pacote opcional de 115 MB, com mais RFCs, runbooks e referências. O download é feito pelo app, verificado por SHA-256 e assinatura Ed25519 e fica em <code>data/knowledge</code>.</p></details>
+          <details><summary>Como funciona o monitoramento contínuo?</summary><p>Você define escopo e intervalo. O app faz uma coleta passiva, compara com a anterior e registra novos ativos, ativos ausentes, achados, gateway e postura. Nesta fase o histórico e os alertas ficam locais; não há envio para nuvem.</p></details>
           <details><summary>Como funciona a licença?</summary><p>Trial de 7 dias e, depois, licença local assinada com Ed25519. No PC, ela é vinculada à máquina; no pendrive, ao serial do USB. A ativação é offline: você importa o arquivo <code>.lic</code>.</p></details>
           <details><summary>Como funciona a licença portátil?</summary><p>O app grava a ativação no próprio pendrive, vinculada ao serial do USB. Funciona em qualquer PC enquanto o pendrive estiver conectado; copiar para outro USB não ativa a licença.</p></details>
           <details><summary>Como funciona a descoberta de switches?</summary><p>Você informa um ou mais perfis SNMP somente leitura (v2c ou v3). O app lê MIBs padrão e devolve switch, MAC, VLAN e porta, sem depender de comando por fabricante.</p></details>

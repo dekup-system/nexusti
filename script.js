@@ -103,8 +103,13 @@
       text: "Checagem passiva de exposição sobre os ativos já descobertos, com evidência e recomendação para a equipe aplicar.",
       list: ["SMBv1, Telnet, RDP, SNMP e HTTP admin", "Sem exploit, força bruta ou alteração", "Relatório PDF, CSV e JSON"],
     },
-    switches: {
-      title: "NexIA Core · switches",
+    monitor: {
+      title: "NexIA Core · monitoramento",
+      heading: "A rede muda. Você sabe.",
+      text: "Coletas passivas agendadas, linha do tempo de novos ativos, achados, gateway e postura. Alertas locais, sem enviar dados para a nuvem.",
+      list: ["Intervalo de 5 minutos a 6 horas", "Novo ativo, achado, gateway e postura", "Histórico local e executar agora"],
+    },
+    switches: {      title: "NexIA Core · switches",
       heading: "SNMP padrão. Qualquer marca.",
       text: "Perfis SNMP v2c/v3 somente leitura leem BRIDGE-MIB e Q-BRIDGE-MIB e normalizam MAC, VLAN e porta — sem comando por fabricante.",
       list: ["Descoberta por gateway, CIDR ou lista de IPs", "MAC → ifIndex → porta → VLAN", "Sem comunidade padrão e sem SET"],
