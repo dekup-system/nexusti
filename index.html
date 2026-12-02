@@ -60,7 +60,7 @@
         "alternateName": "NexIA",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
-        "softwareVersion": "1.0.20",
+        "softwareVersion": "1.0.22",
         "description": "Plataforma Windows para descoberta, topologia, auditoria, monitoramento contínuo, switches por SNMP, coletor remoto e fluxos NetFlow/sFlow, com IA privada local e relatórios executivos.",
         "url": "https://www.nexiacore.com.br/",
         "image": "https://www.nexiacore.com.br/assets/og.jpg",
@@ -74,7 +74,7 @@
           "Notificações por e-mail SMTP, Microsoft Teams e webhook genérico com assinatura HMAC",
           "Coletor remoto por VLAN/site com envio HTTPS e token de inscrição",
           "NetFlow v5 e sFlow v5 com top talkers por origem, destino, porta e protocolo",
-          "Biblioteca profissional opcional de 115 MB, assinada e verificada por SHA-256/Ed25519",
+          "Biblioteca profissional e 38 pacotes especializados já embutidos no instalador, com busca indexada",
           "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB",
         ],
         "offers": {
@@ -101,7 +101,7 @@
             "name": "O NexIA Core precisa de internet?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O núcleo, a descoberta, a auditoria, a IA e a licença funcionam localmente. A internet é necessária apenas para baixar o instalador, a biblioteca profissional opcional ou falar com o suporte."
+              "text": "O núcleo, a descoberta, a auditoria, a IA, a biblioteca, a licença e o monitoramento funcionam localmente. A internet só é necessária para baixar o instalador ou falar com o suporte."
             }
           },
           {
@@ -211,7 +211,7 @@
             <a class="btn btn--primary js-download-trial" href="/api/download">BAIXAR TRIAL <svg class="icon"><use href="#i-arrow"/></svg></a>
             <a class="btn btn--ghost" href="#produto"><svg class="icon"><use href="#i-play"/></svg> Ver o produto</a>
           </div>
-          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 31,6 MB</p>
+          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 53 MB</p>
           <ul class="hero__proof" aria-label="Diferenciais">
             <li><svg class="icon"><use href="#i-check"/></svg> 100% local</li>
             <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento contínuo</li>
@@ -413,8 +413,8 @@
           <article class="bento-card reveal">
             <span class="tag">Conhecimento</span>
             <h3>Offline.<br />Mas não vazio.</h3>
-            <p>Núcleo de 11,4 MB embutido no instalador e no pendrive. Biblioteca profissional de 115 MB é opcional, assinada e verificada.</p>
-            <div class="format-row"><span>11,4 MB core</span><span>115 MB opcional</span><span>Ed25519</span></div>
+            <p>Núcleo e biblioteca já vêm no instalador e no pendrive: 38 pacotes, 126 MB de conteúdo e busca indexada para o agente. Sem download separado.</p>
+            <div class="format-row"><span>126 MB embutido</span><span>38 pacotes</span><span>busca indexada</span></div>
           </article>
 
           <article class="bento-card reveal">
@@ -642,7 +642,7 @@
           <div class="spec"><span>Fluxos</span><p>NetFlow v5 e sFlow v5 com top talkers por origem, destino, porta, protocolo e volume.</p></div>
           <div class="spec"><span>Switches</span><p>SNMP v2c/v3 read-only, IF-MIB, BRIDGE-MIB e Q-BRIDGE-MIB; MAC → porta → VLAN, de qualquer marca.</p></div>
           <div class="spec"><span>Roteador pirata</span><p>Correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV; candidato, VLAN, porta e confiança.</p></div>
-          <div class="spec"><span>Conhecimento</span><p>Núcleo de 11,4 MB embutido e biblioteca de 115 MB opcional, assinada e verificada.</p></div>
+          <div class="spec"><span>Conhecimento</span><p>126 MB já instalados: núcleo, 20 famílias de fabricante, sintomas, compliance, verticais, técnico, relatórios e profissional. Sem download no app.</p></div>
           <div class="spec"><span>Pendrive</span><p>Instalação portátil pelo app, licença vinculada ao serial do USB e dados no próprio pendrive.</p></div>
           <div class="spec"><span>Relatórios</span><p>PDF executivo, CSV para análise e JSON para integração.</p></div>
           <div class="spec"><span>Plataforma</span><p>Windows 10/11, instalação por usuário, SQLite WAL, API local em 127.0.0.1.</p></div>
@@ -661,12 +661,12 @@
           <a class="link" href="#contato">Falar com especialista <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
         <div class="faq__list">
-          <details open><summary>O NexIA Core precisa de internet?</summary><p>O núcleo, a descoberta, a auditoria, a IA e a licença funcionam localmente. A internet só é necessária para baixar o instalador, a biblioteca profissional opcional ou falar com o suporte.</p></details>
+          <details open><summary>O NexIA Core precisa de internet?</summary><p>O núcleo, a descoberta, a auditoria, a IA, a biblioteca, a licença e o monitoramento funcionam localmente. A internet só é necessária para baixar o instalador ou falar com o suporte.</p></details>
           <details><summary>Ele altera a configuração da rede?</summary><p>Não. O produto é somente leitura: descobre, audita e recomenda. Nenhuma alteração é aplicada automaticamente; os comandos ficam com a equipe responsável.</p></details>
           <details><summary>Qual o escopo máximo de uma varredura?</summary><p>Até /22 por execução, com limite de 4.096 hosts. Redes mais amplas são rejeitadas para evitar varreduras acidentais.</p></details>
           <details><summary>Como funciona a IA?</summary><p>Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem.</p></details>
           <details><summary>O que vem embutido no instalador?</summary><p>O núcleo de conhecimento de 11,4 MB: playbooks, comandos de 16 famílias de switches, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs selecionados. Ele é instalado automaticamente também na versão de pendrive.</p></details>
-          <details><summary>O que é a biblioteca profissional?</summary><p>Um pacote opcional de 115 MB, com mais RFCs, runbooks e referências. O download é feito pelo app, verificado por SHA-256 e assinatura Ed25519 e fica em <code>data/knowledge</code>.</p></details>
+          <details><summary>O que vem na biblioteca?</summary><p>Todo o conhecimento já vem instalado: 38 pacotes, incluindo 20 famílias de fabricante, sintomas, compliance, verticais, técnico, relatórios, avaliação da IA e o pacote profissional com RFCs. Não há download separado no app.</p></details>
           <details><summary>Como funciona o monitoramento contínuo?</summary><p>Você define escopo e intervalo. O app faz uma coleta passiva ou ativa, compara com a anterior e registra novos ativos, ativos ausentes, achados, switches, gateway e postura. O histórico fica local; os alertas podem ir para e-mail, Teams ou webhook.</p></details>
           <details><summary>O que é o coletor remoto?</summary><p>O mesmo executável roda em outra VLAN/site com <code>nexiacore collector</code>. Ele envia snapshots por HTTPS para o NexIA central usando um token de inscrição. Nenhuma porta de entrada é aberta na rede.</p></details>
           <details><summary>Quais fluxos são suportados?</summary><p>NetFlow v5 e sFlow v5. NetFlow v9 e IPFIX ainda não são interpretados nesta versão.</p></details>
