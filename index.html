@@ -60,7 +60,7 @@
         "alternateName": "NexIA",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
-        "softwareVersion": "1.0.25",
+        "softwareVersion": "1.0.26",
         "description": "Plataforma Windows para descoberta, topologia, auditoria, monitoramento contínuo, switches por SNMP, coletor remoto e fluxos NetFlow/sFlow, com IA privada local e relatórios executivos.",
         "url": "https://www.nexiacore.com.br/",
         "image": "https://www.nexiacore.com.br/assets/og.jpg",
@@ -70,12 +70,13 @@
           "Descoberta genérica de switches por SNMP v2c/v3 com BRIDGE-MIB e Q-BRIDGE-MIB: MAC → porta → VLAN",
           "Roteador pirata: correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV",
           "Núcleo offline de 11,4 MB embutido (playbooks, comandos, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs)",
-          "Monitoramento contínuo local com agendamento, histórico de mudanças e alertas de novos ativos/achados/gateway",
+          "Monitoramento contínuo local com agendamento, histórico, alertas e coleta SNMP",
+          "Action Engine com backup, diff e auditoria de configuração, além de aprovação humana para mudanças",
           "Notificações por e-mail SMTP, Microsoft Teams e webhook genérico com assinatura HMAC",
           "Coletor remoto por VLAN/site com envio HTTPS e token de inscrição",
-          "NetFlow v5 e sFlow v5 com top talkers por origem, destino, porta e protocolo",
+          "NetFlow v5/v9, IPFIX e sFlow v5 com top talkers e templates",
           "Biblioteca profissional e 38 pacotes especializados já embutidos no instalador, com busca indexada",
-          "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB",
+          "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB"
         ],
         "offers": {
           "@type": "Offer",
@@ -211,7 +212,7 @@
             <a class="btn btn--primary js-download-trial" href="/api/download">BAIXAR TRIAL <svg class="icon"><use href="#i-arrow"/></svg></a>
             <a class="btn btn--ghost" href="#produto"><svg class="icon"><use href="#i-play"/></svg> Ver o produto</a>
           </div>
-          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 53,1 MB</p>
+          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 54,3 MB</p>
           <ul class="hero__proof" aria-label="Diferenciais">
             <li><svg class="icon"><use href="#i-check"/></svg> 100% local</li>
             <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento contínuo</li>
@@ -392,8 +393,8 @@
           <article class="bento-card reveal">
             <span class="tag">Fluxos</span>
             <h3>Tráfego sem espelho.</h3>
-            <p>NetFlow v5 e sFlow v5 mostram top talkers, portas e protocolos. O equipamento exporta para o PC; o app só escuta.</p>
-            <div class="chip-row"><span>NetFlow v5</span><span>sFlow v5</span><span>top talkers</span></div>
+            <p>NetFlow v5/v9, IPFIX e sFlow v5 mostram top talkers, portas e protocolos. O equipamento exporta para o PC; o app só escuta.</p>
+            <div class="chip-row"><span>NetFlow v5/v9</span><span>IPFIX</span><span>sFlow v5</span></div>
           </article>
 
           <article class="bento-card reveal">
@@ -639,7 +640,11 @@
           <div class="spec"><span>Monitoramento</span><p>Coleta agendada passiva ou ativa/SNMP, histórico de mudanças, alertas de ativos/achados/gateway/switches.</p></div>
           <div class="spec"><span>Notificações</span><p>SMTP, Microsoft Teams e webhook com HMAC; segredos no DPAPI e severidade mínima.</p></div>
           <div class="spec"><span>Coletor remoto</span><p>Mesmo executável em outra VLAN/site, envio HTTPS por token e central sem porta de entrada.</p></div>
-          <div class="spec"><span>Fluxos</span><p>NetFlow v5 e sFlow v5 com top talkers por origem, destino, porta, protocolo e volume.</p></div>
+          <div class="spec"><span>Fluxos</span><p>NetFlow v5/v9, IPFIX e sFlow v5 com top talkers e templates por exportador.</p></div>
+          <div class="spec"><span>Ações</span><p>Catálogo controlado, credenciais no DPAPI, aprovação humana, auditoria, backup/diff e compliance de configuração.</p></div>
+          <div class="spec"><span>SLA</span><p>Monitoramento sintético HTTP/TCP/DNS com disponibilidade, latência, P95, histórico e alertas.</p></div>
+          <div class="spec"><span>Integrações</span><p>Jira, GLPI, ServiceNow e webhook; tickets automáticos a partir de alertas.</p></div>
+          <div class="spec"><span>Wi-Fi e IPAM</span><p>Controladora genérica/UniFi, APs/clientes, sites, VLANs, faixas, gateway e responsáveis.</p></div>
           <div class="spec"><span>Switches</span><p>SNMP v2c/v3 read-only, IF-MIB, BRIDGE-MIB e Q-BRIDGE-MIB; MAC → porta → VLAN, de qualquer marca.</p></div>
           <div class="spec"><span>Roteador pirata</span><p>Correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV; candidato, VLAN, porta e confiança.</p></div>
           <div class="spec"><span>Conhecimento</span><p>126 MB já instalados: núcleo, 20 famílias de fabricante, sintomas, compliance, verticais, técnico, relatórios e profissional. Sem download no app.</p></div>
