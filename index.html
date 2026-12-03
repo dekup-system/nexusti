@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NexIA Core — Descoberta, Monitoramento, Switches e Diagnóstico de Rede com IA</title>
-  <meta name="description" content="Software Windows 10/11 para descoberta Zero-Config/multi-VLAN, topologia L2/L3, AD/LDAP, auditoria, monitoramento, switches por SNMP, coletor remoto, SLA e fluxos NetFlow/IPFIX. IA privada offline, operação somente leitura e relatórios em PDF, CSV e JSON." />
+  <title>NexIA Core — O agente que investiga, prova e age na sua rede</title>
+  <meta name="description" content="NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, switches, SLA, Wi-Fi e fluxos. Windows 10/11, offline." />
   <meta name="keywords" content="NexIA Core, monitoramento de rede, descoberta de rede local, topologia de rede Windows, auditoria de segurança de rede, diagnóstico de rede corporativa, inventário de rede VLAN, SNMP switches, NetFlow, sFlow, IA local para redes, software monitoramento de rede offline, M3D Multidev" />
   <meta name="author" content="M3D Multidev" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -15,14 +15,14 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="NexIA Core" />
   <meta property="og:url" content="https://www.nexiacore.com.br/" />
-  <meta property="og:title" content="NexIA Core — Descoberta, Monitoramento, Switches e Diagnóstico de Rede com IA" />
-  <meta property="og:description" content="Descoberta, monitoramento contínuo, switches por SNMP, coletor remoto, fluxos e diagnóstico de rede com IA privada 100% local no Windows. Sem nuvem, sem exposição desnecessária." />
+  <meta property="og:title" content="NexIA Core — O agente que investiga, prova e age" />
+  <meta property="og:description" content="Pare de adivinhar o que quebrou na rede. Transforme uma pergunta em investigação, evidência e ação — sem nuvem e sem achismo." />
   <meta property="og:image" content="https://www.nexiacore.com.br/assets/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="NexIA Core — Descoberta, Monitoramento e Diagnóstico de Rede com IA" />
-  <meta name="twitter:description" content="Descoberta, monitoramento contínuo, switches, coletor remoto e fluxos com IA local no Windows 10/11." />
+  <meta name="twitter:title" content="NexIA Core — o agente que investiga, prova e age" />
+  <meta name="twitter:description" content="Agente local que investiga a rede, mostra evidências e executa ações controladas. Windows 10/11, offline." />
   <meta name="twitter:image" content="https://www.nexiacore.com.br/assets/og.jpg" />
   <link rel="icon" href="assets/favicon.png" sizes="any" />
   <link rel="apple-touch-icon" href="assets/apple-touch.png" />
@@ -30,133 +30,133 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="landing.css" />
+  <script src="landing.js" defer></script>
   <script src="script.js" defer></script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://www.nexiacore.com.br/#website",
-        "url": "https://www.nexiacore.com.br/",
-        "name": "NexIA Core",
-        "alternateName": ["NexIA", "NexIA Core Inteligência de Rede"],
-        "inLanguage": "pt-BR",
-        "publisher": { "@id": "https://www.nexiacore.com.br/#organization" }
-      },
-      {
-        "@type": "Organization",
-        "@id": "https://www.nexiacore.com.br/#organization",
-        "name": "NexIA Core",
-        "url": "https://www.nexiacore.com.br/",
-        "logo": "https://www.nexiacore.com.br/assets/brand-mark.png",
-        "email": "suporte@m3dmultidev.com.br",
-        "sameAs": ["https://www.m3dmultidev.com.br"]
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://www.nexiacore.com.br/#software",
-        "name": "NexIA Core",
-        "alternateName": "NexIA",
-        "applicationCategory": "SecurityApplication",
-        "operatingSystem": "Windows 10, Windows 11 (x64)",
-        "softwareVersion": "1.0.39",
-        "description": "Plataforma Windows para descoberta, topologia, auditoria, monitoramento contínuo, switches por SNMP, coletor remoto e fluxos NetFlow/sFlow, com IA privada local e relatórios executivos.",
-        "url": "https://www.nexiacore.com.br/",
-        "image": "https://www.nexiacore.com.br/assets/og.jpg",
-        "screenshot": "https://www.nexiacore.com.br/assets/shots/dashboard-data.png",
-        "featureList": [
-          "NexIA Agent proativo: observa monitoramento, SLA, Wi-Fi e segurança, avisa no topo e investiga com evidências quando o usuário pergunta",
-          "Descoberta Zero-Config por interfaces, ARP/ND, DHCP/DNS, rotas e TCP, sem depender de IP fixo",
-          "Correlação L2/L3/L4/L7 com VLANs adjacentes TTL=1 em RFC1918, AD/LDAP e grafo de topologia",
-          "Descoberta genérica de switches por SNMP v2c/v3 com BRIDGE-MIB e Q-BRIDGE-MIB: MAC → porta → VLAN",
-          "Roteador pirata: correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV",
-          "Núcleo offline de 11,4 MB embutido (playbooks, comandos, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs)",
-          "Monitoramento contínuo local com agendamento, histórico, alertas e coleta SNMP",
-          "Action Engine com backup, diff e auditoria de configuração, além de aprovação humana para mudanças",
-          "Notificações por e-mail SMTP, Microsoft Teams e webhook genérico com assinatura HMAC",
-          "Coletor remoto por VLAN/site com envio HTTPS e token de inscrição",
-          "NetFlow v5/v9, IPFIX e sFlow v5 com top talkers e templates",
-          "Biblioteca profissional e 38 pacotes especializados já embutidos no instalador, com busca indexada",
-          "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB"
-        ],
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "BRL",
-          "description": "Trial gratuito de 7 dias para Windows 10/11",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.nexiacore.com.br/#contato"
-        },
-        "publisher": { "@id": "https://www.nexiacore.com.br/#organization" },
-        "creator": {
-          "@type": "Organization",
-          "name": "M3D Multidev",
-          "url": "https://www.m3dmultidev.com.br"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.nexiacore.com.br/#faq-schema",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "O NexIA Core precisa de internet?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "O núcleo, a descoberta, a auditoria, a IA, a biblioteca, a licença e o monitoramento funcionam localmente. A internet só é necessária para baixar o instalador ou falar com o suporte."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Ele altera a configuração da rede?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Não. O produto é somente leitura: descobre, audita e recomenda. Nenhuma alteração é aplicada automaticamente; os comandos ficam com a equipe responsável."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Qual o escopo máximo de uma varredura?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Até /22 por execução, com limite de 4.096 hosts. Redes mais amplas são rejeitadas para evitar varreduras acidentais."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Como funciona a IA?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Como funciona a licença?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Trial de 7 dias e, depois, licença local assinada com Ed25519. No PC, ela é vinculada à máquina; no pendrive, ao serial do USB. A ativação é offline: você importa o arquivo .lic."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Funciona em rede com VLANs e legado?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sim. O produto foi feito para redes heterogêneas, com VLANs, equipamentos antigos e pouca documentação. O escopo é declarado por sub-rede."
-            }
-          }
-        ]
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nexiacore.com.br/#website",
+      "url": "https://www.nexiacore.com.br/",
+      "name": "NexIA Core",
+      "alternateName": [
+        "NexIA",
+        "NexIA Core Inteligência de Rede"
+      ],
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://www.nexiacore.com.br/#organization"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.nexiacore.com.br/#organization",
+      "name": "NexIA Core",
+      "url": "https://www.nexiacore.com.br/",
+      "logo": "https://www.nexiacore.com.br/assets/brand-mark.png",
+      "email": "suporte@m3dmultidev.com.br",
+      "sameAs": [
+        "https://www.m3dmultidev.com.br"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.nexiacore.com.br/#software",
+      "name": "NexIA Core",
+      "alternateName": "NexIA",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Windows 10, Windows 11 (x64)",
+      "softwareVersion": "1.0.39",
+      "description": "NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, switches, SLA, Wi-Fi, IPAM e fluxos NetFlow/IPFIX.",
+      "url": "https://www.nexiacore.com.br/",
+      "image": "https://www.nexiacore.com.br/assets/og.jpg",
+      "screenshot": "https://www.nexiacore.com.br/assets/shots/dashboard-data.png",
+      "featureList": [
+        "NexIA Agent que investiga com contexto atualizado, grafo de evidências e execução controlada",
+        "NexIA Agent proativo: observa monitoramento, SLA, Wi-Fi e segurança, avisa no topo e investiga com evidências quando o usuário pergunta",
+        "Descoberta Zero-Config por interfaces, ARP/ND, DHCP/DNS, rotas e TCP, sem depender de IP fixo",
+        "Correlação L2/L3/L4/L7 com VLANs adjacentes TTL=1 em RFC1918, AD/LDAP e grafo de topologia",
+        "Descoberta genérica de switches por SNMP v2c/v3 com BRIDGE-MIB e Q-BRIDGE-MIB: MAC → porta → VLAN",
+        "Roteador pirata: correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV",
+        "Núcleo offline de 11,4 MB embutido (playbooks, comandos, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs)",
+        "Monitoramento contínuo local com agendamento, histórico, alertas e coleta SNMP",
+        "Action Engine com backup, diff e auditoria de configuração, além de aprovação humana para mudanças",
+        "Notificações por e-mail SMTP, Microsoft Teams e webhook genérico com assinatura HMAC",
+        "Coletor remoto por VLAN/site com envio HTTPS e token de inscrição",
+        "NetFlow v5/v9, IPFIX e sFlow v5 com top talkers e templates",
+        "Biblioteca profissional e 38 pacotes especializados já embutidos no instalador, com busca indexada",
+        "Licença portátil vinculada ao serial do pendrive, com dados e ativação no próprio USB"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0.00",
+        "priceCurrency": "BRL",
+        "description": "Trial gratuito de 7 dias para Windows 10/11",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.nexiacore.com.br/#contato"
+      },
+      "publisher": {
+        "@id": "https://www.nexiacore.com.br/#organization"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "M3D Multidev",
+        "url": "https://www.m3dmultidev.com.br"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.nexiacore.com.br/#faq-schema",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O NexIA Core precisa de internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não para operar. Descoberta, auditoria, IA local, biblioteca, licença e monitoramento rodam offline. A internet só é necessária para baixar o instalador ou falar com o suporte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É seguro deixar um agente de IA operar na minha rede?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O agente não recebe shell livre. Ações de leitura rodam direto; mudanças exigem aprovação humana, dry-run, auditoria e rollback. Tudo fica no PC do analista."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O NexIA Core substitui o analista de infraestrutura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Ele elimina triagem manual, coleta dispersa e achismo, liberando o analista sênior para decidir e agir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funciona em ambientes segmentados com múltiplas VLANs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A descoberta Zero-Config usa interfaces, ARP/ND, DHCP/DNS, rotas e VLANs adjacentes com TTL=1 apenas em RFC1918, com AD/LDAP adaptativo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso comprar hardware dedicado ou servidores extras?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Roda em Windows 10/11 no PC do analista. Para multi-site, o mesmo executável pode atuar como coletor remoto em outra VLAN."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
 </head>
-<body>
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
-
-  <svg class="svg-sprite" aria-hidden="true">
+<body class="nx-body">
+<svg class="svg-sprite" aria-hidden="true">
     <symbol id="i-radar" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7a5 5 0 1 0 5 5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.5"/></symbol>
     <symbol id="i-topology" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7.2 6h9.6M6.2 8l4.6 8M17.8 8l-4.6 8"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.4-3 7.5-7 9.5-4-2-7-5.1-7-9.5V6z"/><path d="M9 12l2 2 4-4"/></symbol>
@@ -173,647 +173,290 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
   </svg>
+<div class="noise" aria-hidden="true"></div>
 
-  <div class="noise" aria-hidden="true"></div>
+<header class="nx-header" id="topo">
+  <div class="nx-container nx-header__inner">
+    <a class="nx-brand" href="#topo" aria-label="NexIA Core">
+      <img src="assets/brand-mark.png" alt="" width="42" height="42" />
+      <span><strong>NexIA Core</strong><small>M3D MULTIDEV</small></span>
+      <em class="nx-version">v1.0.39</em>
+    </a>
+    <nav class="nx-nav" id="nav" aria-label="Navegação principal">
+      <a href="#agente">O Agente</a>
+      <a href="#como-funciona">Como Funciona</a>
+      <a href="#capacidades">Capacidades</a>
+      <a href="#seguranca">Segurança Local</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nx-header__actions">
+      <a class="nx-btn nx-btn--primary nx-btn--sm js-download-trial" href="/api/download">Baixar trial de 7 dias</a>
+      <button class="nx-menu" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <svg class="icon"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-  <header class="site-header" id="topo">
-    <div class="container header__inner">
-      <a class="brand" href="#topo" aria-label="NexIA Core — início">
-        <img class="brand__mark" src="assets/brand-mark.png" alt="" width="42" height="42" />
-        <span class="brand__type"><strong>NexIA Core</strong><small>INTELIGÊNCIA DE REDE</small></span>
-      </a>
-      <nav class="nav" id="nav" aria-label="Navegação principal">
-        <a href="#plataforma">Plataforma</a>
-        <a href="#recursos">Recursos</a>
-        <a href="#produto">Produto</a>
-        <a href="#seguranca">Segurança</a>
-        <a href="#contato">Orçamento</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="header__actions">
-        <a class="btn btn--small btn--primary js-download-trial" href="/api/download">BAIXAR TRIAL <svg class="icon"><use href="#i-arrow"/></svg></a>
-        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
-          <svg class="icon"><use href="#i-menu"/></svg>
-        </button>
+<main id="conteudo">
+  <section class="nx-hero" id="agente">
+    <div class="nx-container nx-hero__grid">
+      <div class="nx-hero__copy">
+        <p class="nx-eyebrow">OPERACIONAL <span>•</span> IA LOCAL <span>•</span> WINDOWS 10/11</p>
+        <h1>Pare de adivinhar o que quebrou na rede.<br /><em>Coloque um agente que investiga, prova e age.</em></h1>
+        <p class="nx-lead">Transforme uma pergunta em investigação, evidência e ação — sem nuvem, sem achismo e sem depender de um especialista ao lado.</p>
+
+        <div class="nx-callout">
+          <span class="nx-callout__mark">“</span>
+          <p><strong>O NexIA Agent não só responde.</strong><br />Ele investiga, prova e age.</p>
+        </div>
+
+        <div class="nx-pills">
+          <span><i class="nx-dot"></i> 100% local e offline</span>
+          <span><i class="nx-dot"></i> Multi-VLAN L2–L7</span>
+          <span><i class="nx-dot"></i> Execução com aprovação</span>
+        </div>
+
+        <div class="nx-actions">
+          <a class="nx-btn nx-btn--primary js-download-trial" href="/api/download">Baixar o trial de 7 dias <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="nx-btn nx-btn--ghost" href="#agente-demo">Ver o agente em ação</a>
+        </div>
+        <p class="nx-micro">Windows 10/11 · instalador ~54,5 MB · licença local · sem telemetria.</p>
+      </div>
+
+      <div class="nx-agent-card" id="agente-demo" aria-label="Simulação do NexIA Agent">
+        <div class="nx-agent-card__top">
+          <div class="nx-agent-card__title"><span class="nx-live"></span> NexIA Agent <em>ao vivo</em></div>
+          <span class="nx-mono">contexto atualizado</span>
+        </div>
+        <div class="nx-cases" role="tablist" aria-label="Casos do agente">
+          <button class="is-active" data-agent-case="rogue" role="tab" aria-selected="true">Roteador pirata</button>
+          <button data-agent-case="slow" role="tab" aria-selected="false">Lentidão multi-VLAN</button>
+          <button data-agent-case="dns" role="tab" aria-selected="false">DNS / SLA</button>
+        </div>
+        <div class="nx-agent-body">
+          <p class="nx-agent-question" id="nxCaseQuestion">“Tem um roteador pirata na rede. Onde ele está?”</p>
+          <div class="nx-sep"></div>
+          <div class="nx-step"><span class="nx-step__num">01</span><div><strong>Coleta somente leitura</strong><p id="nxCaseStep1">ARP + DHCP/LLDP + tabela MAC do switch.</p></div><span class="nx-step__state">executando</span></div>
+          <div class="nx-step"><span class="nx-step__num">02</span><div><strong>Correlação</strong><p id="nxCaseStep2">MAC candidato, VLAN, porta física e confiança.</p></div><span class="nx-step__state nx-step__state--ok">OK</span></div>
+          <div class="nx-evidence">
+            <div class="nx-evidence__head"><span>Evidência</span><span class="nx-mono">fonte · hora · confiança</span></div>
+            <div id="nxCaseEvidence">
+              <p><b>MAC</b> aa:bb:cc:dd:ee:01 <span>ARP</span> <span>14:32:08</span> <b class="nx-ok">98%</b></p>
+              <p><b>Porta</b> Gi1/0/24 <span>SNMP</span> <span>14:32:09</span> <b class="nx-ok">96%</b></p>
+              <p><b>Rede</b> 10.20.30.0/24 <span>LLDP</span> <span>14:32:10</span> <b class="nx-ok">91%</b></p>
+            </div>
+          </div>
+          <div class="nx-proposal">
+            <div><span class="nx-proposal__label">Próxima ação</span><p id="nxCaseAction">Isolar a porta Gi1/0/24 com shutdown controlado.</p></div>
+            <button class="nx-btn nx-btn--amber nx-btn--sm" id="nxApprove">Aprovar dry-run</button>
+          </div>
+          <p class="nx-agent-foot" id="nxApproveStatus">Ação de escrita exige aprovação humana, auditoria e rollback.</p>
+        </div>
       </div>
     </div>
-  </header>
-
-  <main id="conteudo">
-    <section class="hero">
-      <div class="hero__media" aria-hidden="true">
-        <img src="assets/img/hero.jpg" alt="" fetchpriority="high" />
+    <div class="nx-hero__stripe">
+      <div class="nx-container nx-stripe__inner">
+        <span><b>100%</b> local</span><span><b>0</b> telemetria</span><span><b>L2–L7</b> topologia</span><span><b>1</b> agente que investiga</span>
       </div>
-      <div class="hero__veil" aria-hidden="true"></div>
-      <div class="container hero__inner">
-        <div class="hero__copy">
-          <p class="eyebrow"><span class="pulse"></span> Inteligência de rede · operação local e contínua</p>
-          <h1>Enxergue a rede.<br /><em>Antes que ela falhe.</em></h1>
-          <p class="hero__lead">Descoberta Zero-Config/multi-VLAN, topologia L2/L3, AD/LDAP, auditoria, monitoramento, switches por SNMP, SLA e fluxos NetFlow/IPFIX em um único painel. O NexIA Core transforma sinais dispersos em decisão — sem enviar a sua rede para a nuvem.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary js-download-trial" href="/api/download">BAIXAR TRIAL <svg class="icon"><use href="#i-arrow"/></svg></a>
-            <a class="btn btn--ghost" href="#produto"><svg class="icon"><use href="#i-play"/></svg> Ver o produto</a>
-          </div>
-          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 54,5 MB</p>
-          <ul class="hero__proof" aria-label="Diferenciais">
-            <li><svg class="icon"><use href="#i-check"/></svg> 100% local</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento contínuo</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Multi-VLAN com coletor</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Somente leitura</li>
-          </ul>
-        </div>
-
-        <div class="hero__visual">
-          <div class="window window--hero" data-tilt>
-            <div class="window__bar"><span></span><span></span><span></span><small>NexIA Core · painel local</small><i class="window__live">ao vivo</i></div>
-            <img src="assets/shots/dashboard-data.png" alt="Painel do NexIA Core com visão geral da rede, postura de segurança e ativos descobertos" width="1440" height="1000" />
-          </div>
-          <div class="float-card float-card--ai">
-            <span class="float-card__icon"><svg class="icon"><use href="#i-ai"/></svg></span>
-            <div><strong>IA local</strong><small>Runtime interno · na sua máquina</small></div>
-            <span class="status-dot"></span>
-          </div>
-          <div class="float-card float-card--safe">
-            <span class="float-card__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
-            <div><strong>Escopo protegido</strong><small>máx. /22 · sem exploits</small></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="container hero__stats">
-        <div><strong data-count="4096">4.096</strong><span>hosts por varredura</span></div>
-        <div><strong data-count="21">21</strong><span>checagens de postura</span></div>
-        <div><strong>8</strong><span>visões integradas</span></div>
-        <div><strong>0</strong><span>dados enviados à nuvem</span></div>
-      </div>
-    </section>
-
-    <section class="strip">
-      <div class="container strip__inner">
-        <p>Feito para quem não pode parar</p>
-        <ul>
-          <li>Corporações</li>
-          <li>Hospitais</li>
-          <li>Indústrias</li>
-          <li>Provedores</li>
-          <li>Escritórios</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section problem" id="plataforma">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">O problema</p>
-          <h2>A rede cresceu.<br /><em>A visibilidade não.</em></h2>
-          <p class="section-head__lead">Em algum lugar entre a planilha, o switch e o chamado de “a internet caiu”, a sua equipe perde tempo tentando responder perguntas que deveriam estar na tela. E a rede muda de novo antes do próximo relatório.</p>
-        </div>
-        <div class="problem__grid">
-          <article class="problem-card reveal">
-            <span class="problem-card__num">01</span>
-            <h3>Inventário espalhado</h3>
-            <p>Ativos em planilhas, VLANs sem dono e equipamentos que ninguém sabe que existem até pararem de responder.</p>
-          </article>
-          <article class="problem-card reveal">
-            <span class="problem-card__num">02</span>
-            <h3>Portas esquecidas</h3>
-            <p>SMBv1, Telnet, RDP exposto, SNMP público. Configurações antigas continuam abertas porque ninguém tem tempo de olhar.</p>
-          </article>
-          <article class="problem-card reveal">
-            <span class="problem-card__num">03</span>
-            <h3>Diagnóstico por tentativa</h3>
-            <p>“É o DNS?”, “É o firewall?”, “É a operadora?”. Sem rota, gateway e saída testados, o incidente vira achismo.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section pillars">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <p class="kicker">A plataforma</p>
-            <h2>Quatro camadas.<br /><em>Uma operação contínua.</em></h2>
-          </div>
-          <p class="section-head__lead">Da primeira varredura ao monitoramento contínuo. O NexIA Core conecta descoberta, mapa, auditoria, diagnóstico, switches e fluxos em um fluxo só.</p>
-        </div>
-        <div class="pillars__grid">
-          <article class="pillar reveal">
-            <span class="pillar__icon"><svg class="icon"><use href="#i-radar"/></svg></span>
-            <span class="pillar__num">01</span>
-            <h3>Descobrir</h3>
-            <p>ARP, ICMP, DNS, SNMP e TCP para encontrar estações, servidores, impressoras e ativos de rede. Modo passivo ou ativo, com escopo explícito.</p>
-            <ul><li>IPv4, VLANs e sub-redes</li><li>Sem SNMP no modo passivo</li><li>Limite de /22 por execução</li></ul>
-          </article>
-          <article class="pillar reveal">
-            <span class="pillar__icon"><svg class="icon"><use href="#i-topology"/></svg></span>
-            <span class="pillar__num">02</span>
-            <h3>Mapear</h3>
-            <p>Topologia, inventário e identidade dos ativos. Gateway, servidores DNS, DHCP e domínio em uma visão que a equipe entende.</p>
-            <ul><li>Mapa de conexões</li><li>Inventário com fabricante e SO</li><li>Organograma e responsáveis</li></ul>
-          </article>
-          <article class="pillar reveal">
-            <span class="pillar__icon"><svg class="icon"><use href="#i-shield"/></svg></span>
-            <span class="pillar__num">03</span>
-            <h3>Auditar</h3>
-            <p>Postura de segurança baseada em evidências: serviços legados, exposição, TLS e configurações de risco — com recomendação e comando.</p>
-            <ul><li>Severidade e confiança</li><li>Camada OSI e evidência</li><li>Plano de remediação</li></ul>
-          </article>
-          <article class="pillar reveal">
-            <span class="pillar__icon"><svg class="icon"><use href="#i-route"/></svg></span>
-            <span class="pillar__num">04</span>
-            <h3>Monitorar e diagnosticar</h3>
-            <p>Agendamento, histórico e alertas; gateway, DNS, TCP, HTTPS e traceroute. Descubra se o problema é local, de saída, de DNS ou de aplicação — e acompanhe a mudança.</p>
-            <ul><li>Monitoramento contínuo</li><li>Switches e fluxos</li><li>Alerta local ou por canal</li></ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section bento" id="recursos">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div>
-            <p class="kicker">Recursos</p>
-            <h2>Profundidade<br /><em>sem complexidade.</em></h2>
-          </div>
-          <p class="section-head__lead">Cada recurso existe para responder uma pergunta real de operação. Nada de dashboard bonito que não leva a uma ação — inclusive switches de marcas diferentes e um roteador pirata na VLAN.</p>
-        </div>
-        <div class="bento__grid">
-          <article class="bento-card bento-card--wide reveal">
-            <div class="bento-card__text">
-              <span class="tag">Descoberta</span>
-              <h3>Uma varredura.<br />A rede que importa.</h3>
-              <p>Combinação de protocolos para não depender de um único sinal. O modo passivo evita ICMP/TCP/SNMP e não altera configurações; depois da primeira foto, o monitoramento mostra o que mudou.</p>
-              <a class="link" href="#produto">Ver como funciona <svg class="icon"><use href="#i-arrow"/></svg></a>
-            </div>
-            <div class="bento-card__visual"><img src="assets/img/topology.jpg" alt="Ilustração de nós de rede conectados em bronze sobre fundo escuro" loading="lazy" /></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Auditoria</span>
-            <h3>Postura, não só portas.</h3>
-            <p>SMBv1, Telnet, RDP, SNMP público, HTTP administrativo, TLS. Cada achado tem severidade, evidência e o comando para corrigir.</p>
-            <div class="mini-list"><span>Crítico</span><span>Alto</span><span>Médio</span><span>Baixo</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Segurança</span>
-            <h3>Verificação passiva.</h3>
-            <p>Analisa ativos e portas já descobertos. Sem exploit, força bruta, DoS, spoofing ou alteração de configuração.</p>
-            <div class="shield-line"><svg class="icon"><use href="#i-shield"/></svg> somente leitura</div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">IA</span>
-            <h3>Inteligência que fica.</h3>
-            <p>Agente local com runtime interno, com fallback para regras. Sua topologia e seus achados não saem da máquina.</p>
-            <div class="chip-row"><span>Runtime interno</span><span>qwen2.5</span><span>offline</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Monitoramento</span>
-            <h3>A rede não fica parada.</h3>
-            <p>Coletas agendadas comparam ativos, achados, gateway e postura. Novo dispositivo, achado crítico ou gateway trocado viram alerta local.</p>
-            <div class="chip-row"><span>agendado</span><span>histórico</span><span>alertas</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Notificações</span>
-            <h3>O alerta chega.</h3>
-            <p>E-mail SMTP, Microsoft Teams ou webhook. Severidade mínima por canal, segredos cifrados no PC e assinatura HMAC no webhook.</p>
-            <div class="chip-row"><span>SMTP</span><span>Teams</span><span>webhook</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Coletor remoto</span>
-            <h3>Uma VLAN não basta.</h3>
-            <p>O mesmo app roda em outra VLAN/site e envia snapshots por HTTPS. O central recebe por token, sem abrir porta de entrada.</p>
-            <div class="format-row"><span>HTTPS</span><span>token</span><span>multi-site</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Fluxos</span>
-            <h3>Tráfego sem espelho.</h3>
-            <p>NetFlow v5/v9, IPFIX e sFlow v5 mostram top talkers, portas e protocolos. O equipamento exporta para o PC; o app só escuta.</p>
-            <div class="chip-row"><span>NetFlow v5/v9</span><span>IPFIX</span><span>sFlow v5</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Switches</span>
-            <h3>Qualquer marca.<br />A mesma verdade.</h3>
-            <p>SNMP v2c/v3 read-only, BRIDGE-MIB e Q-BRIDGE-MIB. Descobre switch, VLAN, MAC e porta sem comando específico de fabricante.</p>
-            <div class="chip-row"><span>SNMP v2c</span><span>SNMP v3</span><span>MAC → porta</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Roteador pirata</span>
-            <h3>Do pcap à porta.</h3>
-            <p>Importa DHCP/LLDP e cruza com a tabela MAC do switch. Mostra candidatos, confiança, VLAN e porta — com evidência.</p>
-            <div class="mini-list"><span>DHCP</span><span>LLDP</span><span>MAC table</span><span>loop</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Conhecimento</span>
-            <h3>Offline.<br />Mas não vazio.</h3>
-            <p>Núcleo e biblioteca já vêm no instalador e no pendrive: 38 pacotes, 126 MB de conteúdo e busca indexada para o agente. Sem download separado.</p>
-            <div class="format-row"><span>126 MB embutido</span><span>38 pacotes</span><span>busca indexada</span></div>
-          </article>
-
-          <article class="bento-card reveal">
-            <span class="tag">Relatórios</span>
-            <h3>Pronto para a diretoria.</h3>
-            <p>Relatórios executivos em PDF, CSV e JSON. Postura, achados, evidências e prioridades em linguagem que a gestão entende.</p>
-            <div class="format-row"><span>PDF</span><span>CSV</span><span>JSON</span></div>
-          </article>
-
-          <article class="bento-card bento-card--accent reveal">
-            <span class="tag">Licença</span>
-            <h3>Local. Assinada.<br />Sua.</h3>
-            <p>Trial de 7 dias e ativação offline com licença Ed25519. Sem servidor de licença, sem dependência de internet.</p>
-            <a class="link" href="#contato">Falar sobre licenciamento <svg class="icon"><use href="#i-arrow"/></svg></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section showcase" id="produto">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">O produto</p>
-          <h2>Uma tela.<br /><em>Todas as respostas.</em></h2>
-          <p class="section-head__lead">Dashboard, monitoramento, fluxos, switches, roteador pirata, biblioteca, segurança e diagnóstico no mesmo lugar. Alterne entre as visões e veja o produto em operação.</p>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Telas do produto">
-          <button class="tab is-active" role="tab" aria-selected="true" data-tab="dashboard">Dashboard</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="monitor">Monitoramento</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="flows">Fluxos</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="switches">Switches</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="rogue">Roteador pirata</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="library">Biblioteca</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="security">Segurança</button>
-          <button class="tab" role="tab" aria-selected="false" data-tab="route">Rota</button>
-        </div>
-
-        <div class="showcase__stage">
-          <div class="window window--stage">
-            <div class="window__bar"><span></span><span></span><span></span><small id="stageTitle">NexIA Core · dashboard</small><i class="window__live">produto real</i></div>
-            <div class="stage-slide is-active" data-panel="dashboard"><img src="assets/shots/dashboard-data.png" alt="Dashboard do NexIA Core com postura de segurança, ativos e identidade" /></div>
-            <div class="stage-slide" data-panel="monitor"><img src="assets/shots/monitor.png" alt="Monitoramento contínuo do NexIA Core com histórico e alertas" /></div>
-            <div class="stage-slide" data-panel="flows"><img src="assets/shots/flows.png" alt="Fluxos NetFlow e sFlow do NexIA Core com top talkers" /></div>
-            <div class="stage-slide" data-panel="switches"><img src="assets/shots/switches.png" alt="Descoberta de switches por SNMP v2c e v3 no NexIA Core" /></div>
-            <div class="stage-slide" data-panel="rogue"><img src="assets/shots/rogue.png" alt="Tela Roteador pirata do NexIA Core com pcap e tabela MAC" /></div>
-            <div class="stage-slide" data-panel="library"><img src="assets/shots/library.png" alt="Biblioteca offline e profissional do NexIA Core" /></div>
-            <div class="stage-slide" data-panel="security"><img src="assets/shots/security.png" alt="Aba Segurança do NexIA Core com verificação passiva e relatórios" /></div>
-            <div class="stage-slide" data-panel="route"><img src="assets/shots/route.png" alt="Aba Rota do NexIA Core com traceroute e diagnóstico de conectividade" /></div>
-          </div>
-          <aside class="stage-aside">
-            <span class="tag">Em operação</span>
-            <h3 id="stageHeading">A rede em uma tela.</h3>
-            <p id="stageText">Ativos, achados, postura e identidade. O resumo que a equipe abre primeiro — e entende sem treinamento.</p>
-            <ul id="stageList">
-              <li>Postura por severidade e camada OSI</li>
-              <li>Identidade, DNS, DHCP e Active Directory</li>
-              <li>Prioridades do dia e atalhos de ação</li>
-            </ul>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section workflow">
-      <div class="container">
-        <div class="workflow__grid">
-          <div class="workflow__copy">
-            <p class="kicker">Como funciona</p>
-            <h2>Do primeiro pacote<br /><em>ao monitoramento contínuo.</em></h2>
-            <p class="section-head__lead">Quatro passos. Sem instalar agente em cada estação; o coletor remoto é opcional para VLANs e sites isolados.</p>
-            <a class="link" href="#contato">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></a>
-          </div>
-          <ol class="steps">
-            <li class="reveal">
-              <span class="steps__num">01</span>
-              <div><h3>Defina o escopo</h3><p>Informe a sub-rede, a janela e a autorização. O NexIA Core valida o limite, ignora adaptadores virtuais e escolhe o modo passivo por padrão.</p></div>
-            </li>
-            <li class="reveal">
-              <span class="steps__num">02</span>
-              <div><h3>Descubra e audite</h3><p>Ativos, portas, serviços e postura. A IA local e o motor de regras transformam evidências em prioridades e recomendações.</p></div>
-            </li>
-            <li class="reveal">
-              <span class="steps__num">03</span>
-              <div><h3>Entregue e acompanhe</h3><p>Relatório em PDF, CSV ou JSON e monitoramento contínuo com histórico. A equipe aplica com janela e rollback — o NexIA Core não altera nada.</p></div>
-            </li>
-            <li class="reveal">
-              <span class="steps__num">04</span>
-              <div><h3>Expanda e notifique</h3><p>Adicione switches por SNMP, fluxos NetFlow/sFlow, coletor em outra VLAN e alertas por e-mail, Teams ou webhook.</p></div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section class="section deep deep--topology">
-      <div class="container deep__grid">
-        <div class="deep__visual reveal">
-          <div class="visual-frame visual-frame--image"><img src="assets/img/topology.jpg" alt="Rede de nós interligados representando a topologia descoberta" loading="lazy" /></div>
-          <div class="visual-note"><svg class="icon"><use href="#i-topology"/></svg><span><strong>Topologia viva</strong><small>ativos, VLANs e vizinhos</small></span></div>
-        </div>
-        <div class="deep__copy">
-          <p class="kicker">Topologia e inventário</p>
-          <h2>A rede deixa de ser<br /><em>uma caixa-preta.</em></h2>
-          <p>Veja o que existe, onde está e como se conecta. O inventário reúne IP, MAC, fabricante, sistema, VLAN e fontes de descoberta — sem planilha paralela.</p>
-          <ul class="check-list">
-            <li><svg class="icon"><use href="#i-check"/></svg> Estações, servidores, impressoras e ativos de rede</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Gateway, DNS, DHCP e domínio em contexto</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Histórico por ativo e evidências da descoberta</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section deep deep--ai">
-      <div class="container deep__grid deep__grid--reverse">
-        <div class="deep__copy">
-          <p class="kicker">Assistente local</p>
-          <h2>IA que explica.<br /><em>Sem sair da rede.</em></h2>
-          <p>Pergunte em português: “o que é uma VLAN?”, “como corrigir SMBv1?”, “por que a internet caiu?”. O assistente usa o modelo local, os playbooks e o núcleo de conhecimento embutido para responder com contexto — não com genérico.</p>
-          <ul class="check-list">
-            <li><svg class="icon"><use href="#i-check"/></svg> Agentes internos, com fallback determinístico por regras</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Respostas com causa, evidência e comando</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Nenhum dado de topologia enviado para fora</li>
-          </ul>
-          <div class="privacy"><svg class="icon"><use href="#i-lock"/></svg><span><strong>Privacidade por arquitetura</strong><small>o modelo roda na máquina, não na nuvem</small></span></div>
-        </div>
-        <div class="deep__visual reveal">
-          <div class="chat-card">
-            <div class="chat-card__head"><img src="assets/brand-mark.png" alt="" width="26" height="26" /><span>Assistente NexIA Core</span><i class="status-dot"></i></div>
-            <div class="chat-bubble chat-bubble--user">Como corrigir SMBv1 no Windows Server?</div>
-            <div class="chat-bubble chat-bubble--ai"><strong>SMBv1 habilitado no host</strong><span>Desative o recurso, remova o protocolo legado e valide com um novo scan. Abaixo, o comando e o rollback.</span><code>Disable-WindowsOptionalFeature -Online -FeatureName smb1protocol</code></div>
-            <div class="chat-input"><span>Pergunte sobre a sua rede…</span><svg class="icon"><use href="#i-arrow"/></svg></div>
-          </div>
-          <div class="visual-note visual-note--ai"><svg class="icon"><use href="#i-ai"/></svg><span><strong>IA local</strong><small>100% GPU · contexto 4096</small></span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section deep deep--route">
-      <div class="container deep__grid">
-        <div class="deep__visual reveal">
-          <div class="window window--small">
-            <div class="window__bar"><span></span><span></span><span></span><small>Diagnóstico de rota</small><i class="window__live">online</i></div>
-            <img src="assets/shots/route.png" alt="Tela de diagnóstico de rota com traceroute e testes de gateway, DNS e HTTPS" loading="lazy" />
-          </div>
-          <div class="route-chips"><span>gateway</span><span>DNS</span><span>TCP 443</span><span>HTTPS</span><span>traceroute</span></div>
-        </div>
-        <div class="deep__copy">
-          <p class="kicker">Diagnóstico</p>
-          <h2>“A internet caiu”<br /><em>deixa de ser resposta.</em></h2>
-          <p>Teste gateway, DNS, saída TCP e HTTPS em sequência. O diagnóstico classifica o ponto de falha e o traceroute mostra o caminho até o destino.</p>
-          <ul class="check-list">
-            <li><svg class="icon"><use href="#i-check"/></svg> Local, DNS, NAT/firewall, proxy ou operadora</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Rota salto a salto, com latência e perda</li>
-            <li><svg class="icon"><use href="#i-check"/></svg> Evidência exportável para o chamado</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section safety" id="seguranca">
-      <div class="container safety__grid">
-        <div class="safety__copy">
-          <p class="kicker">Segurança e limites</p>
-          <h2>Poderoso por dentro.<br /><em>Contido por padrão.</em></h2>
-          <p>O NexIA Core foi desenhado para operar em redes reais, com regras claras. O padrão é não alterar configuração e não explorar falhas. A descoberta passiva é conservadora, mas não silenciosa: pode emitir consultas DNS e ler ARP/LLDP. ICMP, TCP, SNMP, traceroute e TLS são tráfego novo e ficam para ações explicitamente autorizadas.</p>
-          <div class="safety__badge"><svg class="icon"><use href="#i-shield"/></svg><span><strong>Princípio de operação</strong><small>observar, evidendar, recomendar — nunca explorar</small></span></div>
-        </div>
-        <ul class="guards">
-          <li><span>01</span><div><h3>Passivo por padrão</h3><p>Evita ICMP/TCP/SNMP por padrão. Consultas DNS e leitura ARP/LLDP são mínimas e declaradas; o modo ativo exige autorização.</p></div></li>
-          <li><span>02</span><div><h3>Escopo limitado</h3><p>Máximo /22 por execução, com rejeição de redes amplas e adaptadores virtuais.</p></div></li>
-          <li><span>03</span><div><h3>Sem exploit</h3><p>Nada de força bruta, DoS, spoofing ou alteração de configuração.</p></div></li>
-          <li><span>04</span><div><h3>Dados locais</h3><p>SQLite, API em 127.0.0.1 e relatórios na própria máquina.</p></div></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section audience">
-      <div class="container">
-        <div class="section-head section-head--split">
-          <div><p class="kicker">Para quem é</p><h2>Feito para a rede<br /><em>que você realmente tem.</em></h2></div>
-          <p class="section-head__lead">Heterogênea, com legado, VLANs e pouca documentação. É aí que o NexIA Core faz diferença.</p>
-        </div>
-        <div class="audience__grid">
-          <article class="audience-card reveal"><span class="tag">TI interna</span><h3>Menos tempo apagando incêndio.</h3><p>Inventário, postura e diagnóstico em um só lugar. A equipe chega ao problema com evidência, não com tentativa.</p></article>
-          <article class="audience-card reveal"><span class="tag">Redes corporativas</span><h3>Visibilidade sobre a operação.</h3><p>Múltiplas VLANs, filiais, impressoras e dispositivos legados. Relatórios que a gestão entende e a TI consegue executar.</p></article>
-          <article class="audience-card reveal"><span class="tag">Consultorias</span><h3>Um diagnóstico que se apresenta.</h3><p>Levantamento rápido, escopo controlado e relatório executivo para entregar ao cliente no mesmo dia.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section offer">
-      <div class="container">
-        <div class="offer__grid">
-          <article class="offer-card">
-            <span class="tag">Avaliação</span>
-            <h3>7 dias</h3>
-            <p>Teste o produto em ambiente controlado, com escopo explícito e dados locais.</p>
-            <ul><li>Trial completo de 7 dias</li><li>Monitoramento e switches</li><li>Relatório de avaliação</li></ul>
-            <a class="btn btn--ghost" href="#contato">Solicitar avaliação</a>
-          </article>
-          <article class="offer-card offer-card--feature">
-            <span class="tag">Institucional</span>
-            <h3>Licença local</h3>
-            <p>Licença assinada, vinculada à máquina ou ao pendrive e válida sem internet. Inclui monitoramento contínuo, switches, coletor remoto e fluxos.</p>
-            <ul><li>Ativação offline</li><li>Renovação por licença</li><li>Sem servidor de licença</li></ul>
-            <a class="btn btn--primary" href="#contato">Falar com especialista <svg class="icon"><use href="#i-arrow"/></svg></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section specs">
-      <div class="container">
-        <div class="specs__head"><p class="kicker">Ficha técnica</p><h2>O que está por dentro.</h2></div>
-        <div class="specs__grid">
-          <div class="spec"><span>Descoberta</span><p>ARP, ICMP, DNS, SNMP e TCP. IPv4, VLANs e sub-redes; modo passivo e ativo.</p></div>
-          <div class="spec"><span>Multi-site</span><p>Contexto de sites/IPAM e coletores no agente; investigação com escopo e histórico de evidências.</p></div>
-          <div class="spec"><span>Avaliação</span><p>Suíte de cenários simulados para varredura, DNS, internet, Wi-Fi, segurança, configuração e multi-site.</p></div>
-          <div class="spec"><span>Incidentes</span><p>Alertas persistidos com worker em segundo plano, deduplicação, timeline por MAC/serial, ack/resolução/silenciamento e SSE com replay.</p></div>
-          <div class="spec"><span>Proativo</span><p>Monitora mudanças, SLA, APs e achados; mostra contador no atalho do agente e evita repetir o mesmo aviso.</p></div>
-          <div class="spec"><span>NexIA Agent</span><p>Atalho no topo, contexto atualizado, diagnóstico automático somente leitura, plano e grafo de evidências com fonte e status.</p></div>
-          <div class="spec"><span>Zero-Config</span><p>Descoberta orientada por interfaces, ARP/ND, DHCP/DNS, rotas e TCP. VLANs adjacentes com TTL=1 somente em RFC1918; sem WAN.</p></div>
-          <div class="spec"><span>AD/LDAP</span><p>Detecção de domínio, RootDSE e inventário AD read-only com fallback silencioso para workgroup.</p></div>
-          <div class="spec"><span>Auditoria</span><p>Serviços legados, exposição, TLS e configurações de risco, com severidade e evidência.</p></div>
-          <div class="spec"><span>IA</span><p>Runtime interno e agentes locais, com fallback determinístico por regras e playbooks.</p></div>
-          <div class="spec"><span>Diagnóstico</span><p>Gateway, DNS, TCP, HTTPS, traceroute e classificação de falha de internet.</p></div>
-          <div class="spec"><span>Monitoramento</span><p>Coleta agendada passiva ou ativa/SNMP, histórico de mudanças, alertas de ativos/achados/gateway/switches.</p></div>
-          <div class="spec"><span>Notificações</span><p>SMTP, Microsoft Teams e webhook com HMAC; segredos no DPAPI e severidade mínima.</p></div>
-          <div class="spec"><span>Coletor remoto</span><p>Mesmo executável em outra VLAN/site, envio HTTPS por token e central sem porta de entrada.</p></div>
-          <div class="spec"><span>Fluxos</span><p>NetFlow v5/v9, IPFIX e sFlow v5 com top talkers e templates por exportador.</p></div>
-          <div class="spec"><span>Ações</span><p>Catálogo controlado, credenciais no DPAPI, aprovação humana, auditoria, backup/diff, compliance e porta de switch com rollback.</p></div>
-          <div class="spec"><span>SLA</span><p>Monitoramento sintético HTTP/TCP/DNS com disponibilidade, latência, P95, histórico e alertas.</p></div>
-          <div class="spec"><span>Integrações</span><p>Jira, GLPI, ServiceNow e webhook; tickets automáticos a partir de alertas.</p></div>
-          <div class="spec"><span>Wi-Fi e IPAM</span><p>Controladora genérica/UniFi, APs/clientes, sites, VLANs, faixas, gateway e responsáveis.</p></div>
-          <div class="spec"><span>Switches</span><p>SNMP v2c/v3 read-only, IF-MIB, BRIDGE-MIB e Q-BRIDGE-MIB; MAC → porta → VLAN, de qualquer marca.</p></div>
-          <div class="spec"><span>Roteador pirata</span><p>Correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV; candidato, VLAN, porta e confiança.</p></div>
-          <div class="spec"><span>Conhecimento</span><p>126 MB já instalados: núcleo, 20 famílias de fabricante, sintomas, compliance, verticais, técnico, relatórios e profissional. Sem download no app.</p></div>
-          <div class="spec"><span>Pendrive</span><p>Instalação portátil pelo app, licença vinculada ao serial do USB e dados no próprio pendrive.</p></div>
-          <div class="spec"><span>Relatórios</span><p>PDF executivo, CSV para análise e JSON para integração.</p></div>
-          <div class="spec"><span>Plataforma</span><p>Windows 10/11, instalação por usuário, SQLite WAL, API local em 127.0.0.1.</p></div>
-          <div class="spec"><span>Licença</span><p>Trial de 7 dias e ativação local assinada (Ed25519), no PC ou no pendrive, sem validação online.</p></div>
-          <div class="spec"><span>Limites</span><p>Até /22 por execução, 4.096 hosts e escopo sempre declarado.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section faq" id="faq">
-      <div class="container faq__grid">
-        <div class="faq__head">
-          <p class="kicker">Perguntas frequentes</p>
-          <h2>Antes de<br /><em>perguntar.</em></h2>
-          <p class="section-head__lead">Se a sua dúvida não estiver aqui, fale com a gente.</p>
-          <a class="link" href="#contato">Falar com especialista <svg class="icon"><use href="#i-arrow"/></svg></a>
-        </div>
-        <div class="faq__list">
-          <details open><summary>O NexIA Core precisa de internet?</summary><p>O núcleo, a descoberta, a auditoria, a IA, a biblioteca, a licença e o monitoramento funcionam localmente. A internet só é necessária para baixar o instalador ou falar com o suporte.</p></details>
-          <details><summary>Ele altera a configuração da rede?</summary><p>Não. O produto é somente leitura: descobre, audita e recomenda. Nenhuma alteração é aplicada automaticamente; os comandos ficam com a equipe responsável.</p></details>
-          <details><summary>Qual o escopo máximo de uma varredura?</summary><p>Até /22 por execução, com limite de 4.096 hosts. Redes mais amplas são rejeitadas para evitar varreduras acidentais.</p></details>
-          <details><summary>Como funciona a IA?</summary><p>Um agente local com runtime interno, com fallback para regras e playbooks. A topologia, os achados e as perguntas não são enviados para a nuvem.</p></details>
-          <details><summary>O que vem embutido no instalador?</summary><p>O núcleo de conhecimento de 11,4 MB: playbooks, comandos de 16 famílias de switches, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs selecionados. Ele é instalado automaticamente também na versão de pendrive.</p></details>
-          <details><summary>O que vem na biblioteca?</summary><p>Todo o conhecimento já vem instalado: 38 pacotes, incluindo 20 famílias de fabricante, sintomas, compliance, verticais, técnico, relatórios, avaliação da IA e o pacote profissional com RFCs. Não há download separado no app.</p></details>
-          <details><summary>Como funciona o monitoramento contínuo?</summary><p>Você define escopo e intervalo. O app faz uma coleta passiva ou ativa, compara com a anterior e registra novos ativos, ativos ausentes, achados, switches, gateway e postura. O histórico fica local; os alertas podem ir para e-mail, Teams ou webhook.</p></details>
-          <details><summary>O que é o coletor remoto?</summary><p>O mesmo executável roda em outra VLAN/site com <code>nexiacore collector</code>. Ele envia snapshots por HTTPS para o NexIA central usando um token de inscrição. Nenhuma porta de entrada é aberta na rede.</p></details>
-          <details><summary>Quais fluxos são suportados?</summary><p>NetFlow v5 e sFlow v5. NetFlow v9 e IPFIX ainda não são interpretados nesta versão.</p></details>
-          <details><summary>Como funciona a licença?</summary><p>Trial de 7 dias e, depois, licença local assinada com Ed25519. No PC, ela é vinculada à máquina; no pendrive, ao serial do USB. A ativação é offline: você importa o arquivo <code>.lic</code>.</p></details>
-          <details><summary>Como funciona a licença portátil?</summary><p>O app grava a ativação no próprio pendrive, vinculada ao serial do USB. Funciona em qualquer PC enquanto o pendrive estiver conectado; copiar para outro USB não ativa a licença.</p></details>
-          <details><summary>Como funciona a descoberta de switches?</summary><p>Você informa um ou mais perfis SNMP somente leitura (v2c ou v3). O app lê MIBs padrão e devolve switch, MAC, VLAN e porta, sem depender de comando por fabricante.</p></details>
-          <details><summary>Funciona em rede com VLANs e legado?</summary><p>Sim. O produto foi feito para redes heterogêneas, com VLANs, equipamentos antigos e pouca documentação. O escopo é declarado por sub-rede.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta" id="contato">
-      <div class="cta__media" aria-hidden="true"><img src="assets/img/hero.jpg" alt="" loading="lazy" /></div>
-      <div class="container cta__inner">
-        <div class="cta__grid">
-          <div class="cta__copy">
-            <p class="kicker">Próximo passo</p>
-            <h2>Pare de descobrir<br /><em>a queda depois.</em></h2>
-            <p>Diagnóstico inicial, monitoramento contínuo e um caminho claro para switches, coletor remoto e fluxos. Sem compromisso.</p>
-            <ul class="cta__points">
-              <li><svg class="icon"><use href="#i-check"/></svg> Proposta em até 1 dia útil</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Escopo e janela definidos com a sua equipe</li>
-              <li><svg class="icon"><use href="#i-check"/></svg> Atendimento em português</li>
-            </ul>
-          </div>
-
-          <div class="lead-card">
-            <div class="lead-card__head">
-              <span class="tag">Contato</span>
-              <h3>Solicitar Orçamento</h3>
-              <p>Conte um pouco sobre a sua operação. Retornamos com uma proposta e uma agenda.</p>
-            </div>
-            <form id="leadForm" class="lead-form" action="https://api.web3forms.com/submit" method="post">
-              <input type="hidden" name="access_key" value="c1374565-8d4c-49cc-96bf-0ccb49995412" />
-              <input type="hidden" name="subject" value="Solicitar Orçamento — NexIA Core" />
-              <input type="hidden" name="from_name" value="NexIA Core" />
-              <input type="hidden" name="redirect" value="https://www.nexiacore.com.br/#obrigado" />
-              <div class="form-row">
-                <label class="field"><span>Nome *</span><input class="input" name="name" autocomplete="name" required maxlength="120" /></label>
-                <label class="field"><span>E-mail corporativo *</span><input class="input" name="email" type="email" autocomplete="email" required maxlength="160" /></label>
-              </div>
-              <div class="form-row">
-                <label class="field"><span>Empresa *</span><input class="input" name="company" autocomplete="organization" required maxlength="140" /></label>
-                <label class="field"><span>Cargo</span><input class="input" name="role" autocomplete="organization-title" maxlength="100" /></label>
-              </div>
-              <label class="field"><span>Tamanho da rede</span>
-                <select class="select" name="network">
-                  <option value="">Selecione</option>
-                  <option>Até 100 dispositivos</option>
-                  <option>100–500 dispositivos</option>
-                  <option>500–2.000 dispositivos</option>
-                  <option>Mais de 2.000 dispositivos</option>
-                  <option>Múltiplas filiais</option>
-                </select>
-              </label>
-              <label class="field"><span>O que você precisa enxergar?</span>
-                <textarea class="textarea" name="message" rows="3" maxlength="1200" placeholder="Ex.: inventário de VLANs, monitoramento contínuo, switches, fluxos, diagnóstico de internet…"></textarea>
-              </label>
-              <label class="consent"><input type="checkbox" name="consent" required /> Concordo em ser contatado sobre o NexIA Core e li a <a href="#" data-legal="privacidade">política de privacidade</a>.</label>
-              <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
-              <input type="hidden" name="source" value="landing" />
-              <button class="btn btn--primary lead-form__submit" type="submit" id="leadSubmit">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></button>
-              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-              <p class="form-note">Seus dados são usados apenas para responder a este contato. Sem newsletter.</p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <section class="thanks" id="obrigado" hidden>
-    <div class="thanks__card">
-      <span class="thanks__icon"><svg class="icon"><use href="#i-check"/></svg></span>
-      <p class="eyebrow">Solicitação recebida</p>
-      <h1>Obrigado.<br /><em>Já estamos com o seu pedido.</em></h1>
-      <p>Retornamos em até 1 dia útil com uma proposta e os próximos passos. Enquanto isso, você pode conhecer os recursos do produto.</p>
-      <div class="thanks__actions">
-        <a class="btn btn--primary" href="#topo" id="thanksBack">Voltar ao site <svg class="icon"><use href="#i-arrow"/></svg></a>
-      </div>
-      <p class="thanks__note">Seu protocolo é o próprio e-mail de confirmação do Web3Forms.</p>
     </div>
   </section>
 
-  <dialog class="download-modal" id="downloadModal" aria-labelledby="downloadTitle">
-    <div class="download-modal__inner">
-      <div class="download-modal__head">
-        <span class="tag">Download do trial</span>
-        <button class="download-modal__close" type="button" data-close-download aria-label="Fechar instruções">×</button>
+  <section class="nx-section nx-problem" id="plataforma">
+    <div class="nx-container">
+      <div class="nx-section-head">
+        <p class="nx-kicker">O choque de realidade</p>
+        <h2>Por que mais um dashboard<br /><em>não resolve seu plantão.</em></h2>
+        <p>Ferramenta tradicional mostra gráfico. O NexIA mostra o que aconteceu, por que aconteceu e o que fazer agora.</p>
       </div>
-      <h2 id="downloadTitle">Instalador a caminho.<br /><em>Agora veja como abrir.</em></h2>
-      <p class="download-modal__lead">O download começou. Quando terminar, siga estes passos:</p>
-      <ol class="download-steps">
-        <li><strong>Abra a pasta Downloads</strong> e dê duplo clique no arquivo <code>NexIA-Core-Setup...exe</code>.</li>
-        <li>Se o Windows mostrar <strong>“O Windows protegeu o seu PC”</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</li>
-        <li>Siga o instalador. Ele instala por usuário, sem pedir administrador, e não altera a rede.</li>
-        <li>Abra o NexIA Core. O trial é de <strong>7 dias</strong>; a ativação é offline, com o arquivo <code>.lic</code>.</li>
-      </ol>
-      <p class="download-modal__note">O aviso do SmartScreen é esperado porque o instalador ainda não tem assinatura digital paga. Não é necessário desativar o antivírus.</p>
-      <div class="download-modal__actions">
-        <a class="btn btn--primary" href="/api/download">BAIXAR NOVAMENTE <svg class="icon"><use href="#i-arrow"/></svg></a>
-        <button class="btn btn--ghost" type="button" data-close-download>Fechar</button>
+      <div class="nx-compare">
+        <div class="nx-compare__col nx-compare__col--old">
+          <span class="nx-compare__tag">Ferramentas tradicionais</span>
+          <h3>Você olha. E continua no escuro.</h3>
+          <ul>
+            <li><svg class="icon"><use href="#i-x"/></svg> Alerta sem contexto no meio do plantão</li>
+            <li><svg class="icon"><use href="#i-x"/></svg> Gráficos passivos e dashboards infinitos</li>
+            <li><svg class="icon"><use href="#i-x"/></svg> Exige especialista para interpretar cada tela</li>
+            <li><svg class="icon"><use href="#i-x"/></svg> Cega entre VLANs e sem correlação L2–L7</li>
+            <li><svg class="icon"><use href="#i-x"/></svg> Dependência de nuvem e coleta manual</li>
+          </ul>
+        </div>
+        <div class="nx-compare__col nx-compare__col--new">
+          <span class="nx-compare__tag">NexIA Core</span>
+          <h3>Você pergunta. Ele investiga.</h3>
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg> Pergunta em linguagem natural</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Cruza ARP, DNS, SNMP, fluxos e logs</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Explica para qualquer nível técnico</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Enxerga multi-VLAN sem configuração prévia</li>
+            <li><svg class="icon"><use href="#i-check"/></svg> Opera 100% offline, no seu PC</li>
+          </ul>
+        </div>
       </div>
-      <p class="download-modal__small">Se o navegador bloquear o download, permita downloads deste site ou use “Baixar novamente”.</p>
     </div>
-  </dialog>
+  </section>
 
-  <footer class="footer">
-    <div class="container footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="#topo"><img class="brand__mark" src="assets/brand-mark.png" alt="" width="42" height="42" /><span class="brand__type"><strong>NexIA Core</strong><small>INTELIGÊNCIA DE REDE</small></span></a>
-        <p>Inteligência de rede local para quem precisa enxergar antes de agir.</p>
+  <section class="nx-section nx-mechanism" id="como-funciona">
+    <div class="nx-container">
+      <div class="nx-section-head nx-section-head--center">
+        <p class="nx-kicker">O mecanismo único</p>
+        <h2>Contexto atualizado + evidências.<br /><em>Depois, ação segura.</em></h2>
+        <p class="nx-mono nx-mechanism__formula">Agente com contexto atualizado + grafo de evidências + execução segura.</p>
       </div>
-      <div class="footer__col"><h4>Produto</h4><a href="#plataforma">Plataforma</a><a href="#recursos">Recursos</a><a href="#produto">Telas</a><a href="#seguranca">Segurança</a></div>
-      <div class="footer__col"><h4>Empresa</h4><a href="#contato">Orçamento</a><a href="#faq">FAQ</a><a href="#contato">Contato</a></div>
-      <div class="footer__col"><h4>Legal</h4><a href="#" data-legal="privacidade">Privacidade</a><a href="#" data-legal="termos">Termos</a><a href="#" data-legal="licenca">Licença</a></div>
-    </div>
-    <div class="container footer__bottom">
-      <span>© <span id="year">2026</span> NexIA Core · Inteligência de rede.</span>
-      <div class="footer__meta">
-        <a class="footer__dev" href="https://www.m3dmultidev.com.br" target="_blank" rel="noopener noreferrer" aria-label="M3D MULTIDEV — site da desenvolvedora">
-          <img src="assets/m3d-logo.png" alt="M3D MULTIDEV" width="30" height="30" loading="lazy" />
-          <span>Desenvolvido por <strong>M3D MULTIDEV</strong></span>
-        </a>
-        <span class="footer__badge"><span class="status-dot"></span> Operação local · sem cloud</span>
+      <div class="nx-steps">
+        <article class="nx-step-card"><span>01</span><h3>Pergunta ou sinal</h3><p>Você pergunta em português claro. Ou o monitor detecta uma anomalia de SLA, Wi-Fi ou topologia.</p><em>Entrada</em></article>
+        <article class="nx-step-card"><span>02</span><h3>Investigação automática</h3><p>O agente monta um plano e executa checagens somente leitura em ativos, switches, rotas, DNS, logs e fluxos.</p><em>Coleta</em></article>
+        <article class="nx-step-card"><span>03</span><h3>Grafo de evidências</h3><p>Cada conclusão exibe fonte, horário e confiança. Se falta dado, ele não inventa: aponta o que coletar.</p><em>Prova</em></article>
+        <article class="nx-step-card"><span>04</span><h3>Ação controlada</h3><p>Mudanças exigem aprovação explícita, com dry-run, auditoria e plano de rollback. Sem shell livre.</p><em>Execução</em></article>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <dialog class="legal" id="legalDialog">
-    <button class="legal__close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
-    <h3 id="legalTitle">Privacidade</h3>
-    <div id="legalBody"></div>
-  </dialog>
+  <section class="nx-section nx-bento-section" id="capacidades">
+    <div class="nx-container">
+      <div class="nx-section-head">
+        <p class="nx-kicker">Capacidades que mudam o plantão</p>
+        <h2>Não é uma tela.<br /><em>É uma operação inteira.</em></h2>
+        <p>Recurso técnico com consequência prática. Sem enfeite, sem dashboard teatral.</p>
+      </div>
+      <div class="nx-bento">
+        <article class="nx-bento-card nx-bento-card--wide nx-bento-card--accent">
+          <span class="nx-card-num">01 / AGENTE</span>
+          <h3>Diagnóstico sem gargalo de especialista</h3>
+          <p>O agente responde o que encontrou, o que significa e qual é o próximo passo. Seu time entende sem abrir cinco ferramentas.</p>
+          <div class="nx-mini-code"><span>pergunta</span><b>“a internet caiu”</b><span>→</span><b>DNS falhou · 3 evidências</b></div>
+        </article>
+        <article class="nx-bento-card"><span class="nx-card-num">02 / L2</span><h3>MAC → porta → VLAN</h3><p>Switches SNMP v2c/v3 e detecção de roteador pirata. Do sintoma à porta física.</p><div class="nx-tagrow"><span>SNMP</span><span>BRIDGE-MIB</span><span>LLDP</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">03 / ZERO-CONFIG</span><h3>Multi-VLAN sem decorar escopo</h3><p>Interfaces, ARP/ND, DHCP/DNS, rotas, TTL=1 em RFC1918 e AD/LDAP adaptativo.</p><div class="nx-tagrow"><span>L2–L7</span><span>AD/LDAP</span><span>zero-config</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">04 / MEMÓRIA</span><h3>O ativo muda de IP. A história fica.</h3><p>Identidade por MAC/serial, timeline por ativo e incidente, histórico consultável pelo agente.</p><div class="nx-tagrow"><span>timeline</span><span>MAC/serial</span><span>incidentes</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">05 / PROATIVO</span><h3>O problema chega antes do chamado</h3><p>Wi-Fi, SLA, segurança e topologia viram incidentes com reconhecer, resolver e silenciar.</p><div class="nx-tagrow"><span>SSE</span><span>ack</span><span>silence</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">06 / MULTI-SITE</span><h3>Uma operação. Vários sites.</h3><p>Faixas, VLANs, gateways, responsáveis e coletores remotos com contexto de site no agente.</p><div class="nx-tagrow"><span>IPAM</span><span>coletor</span><span>multi-site</span></div></article>
+        <article class="nx-bento-card nx-bento-card--wide"><span class="nx-card-num">07 / OPERAÇÃO</span><h3>Do fluxo ao ticket, sem trocar de contexto.</h3><p>NetFlow v5/v9, IPFIX, sFlow v5, SLA, backup/diff de configuração, inventário, Jira, GLPI, ServiceNow e webhook.</p><div class="nx-tagrow"><span>NetFlow</span><span>IPFIX</span><span>sFlow</span><span>Jira</span><span>GLPI</span><span>ServiceNow</span></div></article>
+        <article class="nx-bento-card nx-bento-card--accent"><span class="nx-card-num">08 / SOBERANIA</span><h3>Seus dados não vão para a nuvem.</h3><p>IA embarcada, biblioteca local, zero telemetria. Roda no PC ou direto do pendrive.</p><div class="nx-tagrow"><span>offline</span><span>DPAPI</span><span>pendrive</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="nx-section nx-trust" id="seguranca">
+    <div class="nx-container nx-trust__grid">
+      <div>
+        <p class="nx-kicker">Segurança e privacidade</p>
+        <h2>Feito para redes onde<br /><em>vazar topologia não é opção.</em></h2>
+        <p class="nx-lead">O agente opera no limite da leitura. A escrita só existe quando você aprova, com trilha e rollback.</p>
+      </div>
+      <div class="nx-trust__cards">
+        <article><svg class="icon"><use href="#i-lock"/></svg><div><h3>Zero nuvem obrigatória</h3><p>Credenciais, inventário e topologia não saem da máquina do analista.</p></div></article>
+        <article><svg class="icon"><use href="#i-shield"/></svg><div><h3>Sem shell livre</h3><p>O modelo não tem acesso irrestrito ao sistema operacional. Só ações do catálogo.</p></div></article>
+        <article><svg class="icon"><use href="#i-check"/></svg><div><h3>Governança humana</h3><p>Leitura automática. Escrita após dry-run, aprovação e registro de rollback.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="nx-section nx-faq" id="faq">
+    <div class="nx-container nx-faq__grid">
+      <div><p class="nx-kicker">Objeções, sem rodeio</p><h2>Antes que você<br /><em>pergunte.</em></h2><p class="nx-lead">Respostas curtas para decisões técnicas.</p></div>
+      <div class="nx-faq__list">
+        <details><summary>Precisa de internet para funcionar?</summary><p>Não para operar. Descoberta, auditoria, IA local, biblioteca, licença e monitoramento rodam offline. Internet só é necessária para baixar o instalador ou falar com o suporte.</p></details>
+        <details><summary>É seguro deixar um agente de IA operar na minha rede?</summary><p>O agente não recebe shell livre. Ações de leitura rodam direto; mudanças exigem aprovação humana, dry-run, auditoria e rollback. Tudo fica no seu PC.</p></details>
+        <details><summary>O NexIA Core substitui o analista de infraestrutura?</summary><p>Não. Ele elimina triagem manual, coleta dispersa e achismo. O analista sênior ganha tempo para decidir e agir, em vez de juntar evidência.</p></details>
+        <details><summary>Funciona em ambientes segmentados com múltiplas VLANs?</summary><p>Sim. A descoberta Zero-Config usa interfaces, ARP/ND, DHCP/DNS, rotas e VLANs adjacentes com TTL=1 apenas em RFC1918. AD/LDAP é adaptativo.</p></details>
+        <details><summary>Preciso comprar hardware dedicado ou servidores extras?</summary><p>Não. Roda em Windows 10/11 no PC do analista. Para multi-site, o mesmo executável pode atuar como coletor remoto em outra VLAN.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="nx-final" id="contato">
+    <div class="nx-container nx-final__inner">
+      <p class="nx-kicker">O próximo passo</p>
+      <h2>Pare de apagar incêndio no escuro.<br /><em>Coloque o NexIA Agent na sua rede hoje.</em></h2>
+      <p>Instale em minutos no Windows 10 ou 11, rode a descoberta zero-config e veja evidências reais da sua infraestrutura nos primeiros minutos.</p>
+      <div class="nx-actions nx-actions--center">
+        <a class="nx-btn nx-btn--primary nx-btn--lg js-download-trial" href="/api/download">Baixar o trial de 7 dias <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a class="nx-btn nx-btn--ghost" href="#agente-demo">Ver o agente em ação</a>
+      </div>
+      <p class="nx-micro">Versão 1.0.39 · Windows 10/11 (~54,5 MB) · operação 100% local e offline.</p>
+    </div>
+  </section>
+
+  <section class="nx-section nx-lead-section" id="orcamento">
+    <div class="nx-container nx-lead-grid">
+      <div>
+        <p class="nx-kicker">Fale com especialista</p>
+        <h2>Quer ver o agente<br /><em>na sua rede?</em></h2>
+        <p class="nx-lead">Conte o tamanho do ambiente e o que precisa enxergar. Retornamos com uma proposta e uma agenda.</p>
+        <ul class="nx-check-list"><li>Proposta em até 1 dia útil</li><li>Escopo e janela definidos com sua equipe</li><li>Atendimento em português</li></ul>
+      </div>
+      <form id="leadForm" class="lead-form nx-lead-form" action="https://api.web3forms.com/submit" method="post">
+        <input type="hidden" name="access_key" value="c1374565-8d4c-49cc-96bf-0ccb49995412" />
+        <input type="hidden" name="subject" value="Solicitar Orçamento — NexIA Core" />
+        <input type="hidden" name="from_name" value="NexIA Core" />
+        <input type="hidden" name="redirect" value="https://www.nexiacore.com.br/#obrigado" />
+        <div class="form-row">
+          <label class="field"><span>Nome *</span><input class="input" name="name" autocomplete="name" required maxlength="120" /></label>
+          <label class="field"><span>E-mail corporativo *</span><input class="input" name="email" type="email" autocomplete="email" required maxlength="160" /></label>
+        </div>
+        <div class="form-row">
+          <label class="field"><span>Empresa *</span><input class="input" name="company" autocomplete="organization" required maxlength="140" /></label>
+          <label class="field"><span>Cargo</span><input class="input" name="role" autocomplete="organization-title" maxlength="100" /></label>
+        </div>
+        <label class="field"><span>Tamanho da rede</span>
+          <select class="select" name="network"><option value="">Selecione</option><option>Até 100 dispositivos</option><option>100–500 dispositivos</option><option>500–2.000 dispositivos</option><option>Mais de 2.000 dispositivos</option><option>Múltiplas filiais</option></select>
+        </label>
+        <label class="field"><span>O que você precisa enxergar?</span><textarea class="textarea" name="message" rows="3" maxlength="1200" placeholder="Ex.: inventário de VLANs, monitoramento contínuo, switches, fluxos, diagnóstico de internet…"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" required /> Concordo em ser contatado sobre o NexIA Core e li a <a href="#" data-legal="privacidade">política de privacidade</a>.</label>
+        <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input type="hidden" name="source" value="landing" />
+        <button class="btn btn--primary lead-form__submit" type="submit" id="leadSubmit">Solicitar orçamento <svg class="icon"><use href="#i-arrow"/></svg></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note">Seus dados são usados apenas para responder a este contato. Sem newsletter.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<section class="thanks" id="obrigado" hidden>
+  <div class="thanks__card">
+    <span class="thanks__icon"><svg class="icon"><use href="#i-check"/></svg></span>
+    <p class="eyebrow">Solicitação recebida</p>
+    <h1>Obrigado.<br /><em>Já estamos com o seu pedido.</em></h1>
+    <p>Retornamos em até 1 dia útil com uma proposta e os próximos passos. Enquanto isso, você pode conhecer o agente.</p>
+    <div class="thanks__actions"><a class="btn btn--primary" href="#topo" id="thanksBack">Voltar ao site <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+    <p class="thanks__note">Seu protocolo é o próprio e-mail de confirmação do Web3Forms.</p>
+  </div>
+</section>
+
+<dialog class="download-modal" id="downloadModal" aria-labelledby="downloadTitle">
+  <div class="download-modal__inner">
+    <div class="download-modal__head"><span class="tag">Download do trial</span><button class="download-modal__close" type="button" data-close-download aria-label="Fechar instruções">×</button></div>
+    <h2 id="downloadTitle">Instalador a caminho.<br /><em>Agora veja como abrir.</em></h2>
+    <p class="download-modal__lead">O download começou. Quando terminar, siga estes passos:</p>
+    <ol class="download-steps">
+      <li><strong>Abra a pasta Downloads</strong> e dê duplo clique no arquivo <code>NexIA-Core-Setup...exe</code>.</li>
+      <li>Se o Windows mostrar <strong>“O Windows protegeu o seu PC”</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</li>
+      <li>Siga o instalador. Ele instala por usuário, sem pedir administrador, e não altera a rede.</li>
+      <li>Abra o NexIA Core. O trial é de <strong>7 dias</strong>; a ativação é offline, com o arquivo <code>.lic</code>.</li>
+    </ol>
+    <p class="download-modal__note">O aviso do SmartScreen é esperado porque o instalador ainda não tem assinatura digital paga. Não é necessário desativar o antivírus.</p>
+    <div class="download-modal__actions"><a class="btn btn--primary" href="/api/download">BAIXAR NOVAMENTE <svg class="icon"><use href="#i-arrow"/></svg></a><button class="btn btn--ghost" type="button" data-close-download>Fechar</button></div>
+    <p class="download-modal__small">Se o navegador bloquear o download, permita downloads deste site ou use “Baixar novamente”.</p>
+  </div>
+</dialog>
+
+<footer class="nx-footer">
+  <div class="nx-container nx-footer__grid">
+    <div><a class="nx-brand" href="#topo"><img src="assets/brand-mark.png" alt="" width="38" height="38" /><span><strong>NexIA Core</strong><small>M3D MULTIDEV</small></span></a><p>Inteligência de rede local para quem precisa enxergar antes de agir.</p></div>
+    <div><h4>Produto</h4><a href="#agente">O Agente</a><a href="#como-funciona">Como Funciona</a><a href="#capacidades">Capacidades</a><a href="#seguranca">Segurança</a></div>
+    <div><h4>Empresa</h4><a href="#orcamento">Orçamento</a><a href="#faq">FAQ</a><a href="mailto:suporte@m3dmultidev.com.br">Contato</a></div>
+    <div><h4>Legal</h4><a href="#" data-legal="privacidade">Privacidade</a><a href="#" data-legal="termos">Termos</a><a href="#" data-legal="licenca">Licença</a></div>
+  </div>
+  <div class="nx-container nx-footer__bottom"><span>© <span id="year">2026</span> NexIA Core · Inteligência de rede.</span><span class="nx-mono">v1.0.39 · offline · sem telemetria</span></div>
+</footer>
+
+<dialog class="legal" id="legalDialog">
+  <button class="legal__close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+  <h3 id="legalTitle">Privacidade</h3>
+  <div id="legalBody"></div>
+</dialog>
+
 </body>
 </html>
