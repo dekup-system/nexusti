@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NexIA Core — Descoberta, Monitoramento, Switches e Diagnóstico de Rede com IA</title>
-  <meta name="description" content="Software Windows 10/11 para descoberta, topologia, auditoria de postura, monitoramento contínuo, switches por SNMP, coletor remoto por VLAN/site e fluxos NetFlow/sFlow. IA privada offline, operação somente leitura e relatórios em PDF, CSV e JSON." />
+  <meta name="description" content="Software Windows 10/11 para descoberta Zero-Config/multi-VLAN, topologia L2/L3, AD/LDAP, auditoria, monitoramento, switches por SNMP, coletor remoto, SLA e fluxos NetFlow/IPFIX. IA privada offline, operação somente leitura e relatórios em PDF, CSV e JSON." />
   <meta name="keywords" content="NexIA Core, monitoramento de rede, descoberta de rede local, topologia de rede Windows, auditoria de segurança de rede, diagnóstico de rede corporativa, inventário de rede VLAN, SNMP switches, NetFlow, sFlow, IA local para redes, software monitoramento de rede offline, M3D Multidev" />
   <meta name="author" content="M3D Multidev" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -60,13 +60,14 @@
         "alternateName": "NexIA",
         "applicationCategory": "SecurityApplication",
         "operatingSystem": "Windows 10, Windows 11 (x64)",
-        "softwareVersion": "1.0.26",
+        "softwareVersion": "1.0.27",
         "description": "Plataforma Windows para descoberta, topologia, auditoria, monitoramento contínuo, switches por SNMP, coletor remoto e fluxos NetFlow/sFlow, com IA privada local e relatórios executivos.",
         "url": "https://www.nexiacore.com.br/",
         "image": "https://www.nexiacore.com.br/assets/og.jpg",
         "screenshot": "https://www.nexiacore.com.br/assets/shots/dashboard-data.png",
         "featureList": [
-          "Descoberta de rede local via ARP, ICMP, DNS, SNMP e TCP (até /22 e 4.096 hosts)",
+          "Descoberta Zero-Config por interfaces, ARP/ND, DHCP/DNS, rotas e TCP, sem depender de IP fixo",
+          "Correlação L2/L3/L4/L7 com VLANs adjacentes TTL=1 em RFC1918, AD/LDAP e grafo de topologia",
           "Descoberta genérica de switches por SNMP v2c/v3 com BRIDGE-MIB e Q-BRIDGE-MIB: MAC → porta → VLAN",
           "Roteador pirata: correlação de pcap DHCP/LLDP com tabela MAC de Cisco, Huawei, Aruba e CSV",
           "Núcleo offline de 11,4 MB embutido (playbooks, comandos, TCP/IP, VLAN, STP, DHCP, SNMP, MIBs e RFCs)",
@@ -207,12 +208,12 @@
         <div class="hero__copy">
           <p class="eyebrow"><span class="pulse"></span> Inteligência de rede · operação local e contínua</p>
           <h1>Enxergue a rede.<br /><em>Antes que ela falhe.</em></h1>
-          <p class="hero__lead">Descoberta, topologia, auditoria, monitoramento contínuo, switches por SNMP, coletor remoto e fluxos NetFlow/sFlow em um único painel. O NexIA Core transforma sinais dispersos em decisão — sem enviar a sua rede para a nuvem.</p>
+          <p class="hero__lead">Descoberta Zero-Config/multi-VLAN, topologia L2/L3, AD/LDAP, auditoria, monitoramento, switches por SNMP, SLA e fluxos NetFlow/IPFIX em um único painel. O NexIA Core transforma sinais dispersos em decisão — sem enviar a sua rede para a nuvem.</p>
           <div class="hero__actions">
             <a class="btn btn--primary js-download-trial" href="/api/download">BAIXAR TRIAL <svg class="icon"><use href="#i-arrow"/></svg></a>
             <a class="btn btn--ghost" href="#produto"><svg class="icon"><use href="#i-play"/></svg> Ver o produto</a>
           </div>
-          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 54,3 MB</p>
+          <p class="hero__download">Trial de 7 dias · Windows 10/11 · instalador de 54,5 MB</p>
           <ul class="hero__proof" aria-label="Diferenciais">
             <li><svg class="icon"><use href="#i-check"/></svg> 100% local</li>
             <li><svg class="icon"><use href="#i-check"/></svg> Monitoramento contínuo</li>
@@ -634,6 +635,8 @@
         <div class="specs__head"><p class="kicker">Ficha técnica</p><h2>O que está por dentro.</h2></div>
         <div class="specs__grid">
           <div class="spec"><span>Descoberta</span><p>ARP, ICMP, DNS, SNMP e TCP. IPv4, VLANs e sub-redes; modo passivo e ativo.</p></div>
+          <div class="spec"><span>Zero-Config</span><p>Descoberta orientada por interfaces, ARP/ND, DHCP/DNS, rotas e TCP. VLANs adjacentes com TTL=1 somente em RFC1918; sem WAN.</p></div>
+          <div class="spec"><span>AD/LDAP</span><p>Detecção de domínio, RootDSE e inventário AD read-only com fallback silencioso para workgroup.</p></div>
           <div class="spec"><span>Auditoria</span><p>Serviços legados, exposição, TLS e configurações de risco, com severidade e evidência.</p></div>
           <div class="spec"><span>IA</span><p>Runtime interno e agentes locais, com fallback determinístico por regras e playbooks.</p></div>
           <div class="spec"><span>Diagnóstico</span><p>Gateway, DNS, TCP, HTTPS, traceroute e classificação de falha de internet.</p></div>
