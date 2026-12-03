@@ -426,19 +426,24 @@
 </section>
 
 <dialog class="download-modal" id="downloadModal" aria-labelledby="downloadTitle">
-  <div class="download-modal__inner">
+  <div class="download-modal__inner nx-modal">
+    <div class="nx-modal__brand">
+      <span class="nx-modal__product"><img src="assets/brand-mark.png" alt="" width="28" height="28" /><strong>NexIA Core</strong><em>v1.0.39</em></span>
+      <span class="nx-modal__by">by <img src="assets/m3d-logo.png" alt="M3D MULTIDEV" width="20" height="20" /><b>M3D MULTIDEV</b></span>
+    </div>
     <div class="download-modal__head"><span class="tag">Download do trial</span><button class="download-modal__close" type="button" data-close-download aria-label="Fechar instruções">×</button></div>
     <h2 id="downloadTitle">Instalador a caminho.<br /><em>Agora veja como abrir.</em></h2>
-    <p class="download-modal__lead">O download começou. Quando terminar, siga estes passos:</p>
-    <ol class="download-steps">
-      <li><strong>Abra a pasta Downloads</strong> e dê duplo clique no arquivo <code>NexIA-Core-Setup...exe</code>.</li>
-      <li>Se o Windows mostrar <strong>“O Windows protegeu o seu PC”</strong>, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</li>
-      <li>Siga o instalador. Ele instala por usuário, sem pedir administrador, e não altera a rede.</li>
-      <li>Abra o NexIA Core. O trial é de <strong>7 dias</strong>; a ativação é offline, com o arquivo <code>.lic</code>.</li>
+    <p class="download-modal__lead">O download começou. Siga os passos abaixo; o app não altera a rede na instalação.</p>
+    <div class="nx-modal-warning"><span>!</span><p><strong>SmartScreen do Windows:</strong> se aparecer “O Windows protegeu o seu PC”, clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p></div>
+    <ol class="download-steps nx-modal-steps">
+      <li><span>01</span><div><strong>Abra a pasta Downloads</strong><p>Dê duplo clique em <code>NexIA-Core-Setup...exe</code>.</p></div></li>
+      <li><span>02</span><div><strong>Instale por usuário</strong><p>Sem administrador. A instalação não altera a rede.</p></div></li>
+      <li><span>03</span><div><strong>Ative o trial de 7 dias</strong><p>A ativação é offline, com o arquivo <code>.lic</code>.</p></div></li>
     </ol>
-    <p class="download-modal__note">O aviso do SmartScreen é esperado porque o instalador ainda não tem assinatura digital paga. Não é necessário desativar o antivírus.</p>
-    <div class="download-modal__actions"><a class="btn btn--primary" href="/api/download">BAIXAR NOVAMENTE <svg class="icon"><use href="#i-arrow"/></svg></a><button class="btn btn--ghost" type="button" data-close-download>Fechar</button></div>
+    <p class="download-modal__note">O aviso do SmartScreen é esperado porque o instalador ainda não tem assinatura digital paga. Não desative o antivírus.</p>
+    <div class="download-modal__actions"><a class="nx-btn nx-btn--primary" href="/api/download">Baixar novamente <svg class="icon"><use href="#i-arrow"/></svg></a><button class="nx-btn nx-btn--ghost" type="button" data-close-download>Fechar</button></div>
     <p class="download-modal__small">Se o navegador bloquear o download, permita downloads deste site ou use “Baixar novamente”.</p>
+    <div class="nx-modal__foot">NexIA Core é um produto <a href="https://www.m3dmultidev.com.br" target="_blank" rel="noopener noreferrer">M3D MULTIDEV</a> · suporte@m3dmultidev.com.br</div>
   </div>
 </dialog>
 
@@ -449,7 +454,14 @@
     <div><h4>Empresa</h4><a href="#orcamento">Orçamento</a><a href="#faq">FAQ</a><a href="mailto:suporte@m3dmultidev.com.br">Contato</a></div>
     <div><h4>Legal</h4><a href="#" data-legal="privacidade">Privacidade</a><a href="#" data-legal="termos">Termos</a><a href="#" data-legal="licenca">Licença</a></div>
   </div>
-  <div class="nx-container nx-footer__bottom"><span>© <span id="year">2026</span> NexIA Core · Inteligência de rede.</span><span class="nx-mono">v1.0.39 · offline · sem telemetria</span></div>
+  <div class="nx-container nx-footer__bottom">
+    <span>© <span id="year">2026</span> NexIA Core · Inteligência de rede.</span>
+    <a class="nx-m3d" href="https://www.m3dmultidev.com.br" target="_blank" rel="noopener noreferrer" aria-label="M3D MULTIDEV — site oficial">
+      <img src="assets/m3d-logo.png" alt="M3D MULTIDEV" width="24" height="24" />
+      <span>Desenvolvido por <strong>M3D MULTIDEV</strong></span>
+    </a>
+    <span class="nx-mono">v1.0.39 · offline · sem telemetria</span>
+  </div>
 </footer>
 
 <dialog class="legal" id="legalDialog">
