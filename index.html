@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>NexIA Core — O agente que investiga, prova e age na sua rede</title>
-  <meta name="description" content="NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, switches, SLA, Wi-Fi e fluxos. Windows 10/11, offline." />
+  <meta name="description" content="NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, OUI IEEE, LDAP/AD com LDAPS, identidade de ativo, switches, SLA, Wi-Fi e fluxos. Windows 10/11, local/on-prem." />
   <meta name="keywords" content="NexIA Core, monitoramento de rede, descoberta de rede local, topologia de rede Windows, auditoria de segurança de rede, diagnóstico de rede corporativa, inventário de rede VLAN, SNMP switches, NetFlow, sFlow, IA local para redes, software monitoramento de rede offline, M3D Multidev" />
   <meta name="author" content="M3D Multidev" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -68,8 +68,8 @@
       "alternateName": "NexIA",
       "applicationCategory": "SecurityApplication",
       "operatingSystem": "Windows 10, Windows 11 (x64)",
-      "softwareVersion": "1.0.46",
-      "description": "NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, switches, SLA, Wi-Fi, IPAM e fluxos NetFlow/IPFIX.",
+      "softwareVersion": "1.0.68",
+      "description": "NexIA Core: agente local de IA que investiga a rede, mostra evidências e executa ações controladas com aprovação. Descoberta Zero-Config multi-VLAN, OUI IEEE, LDAP/AD com LDAPS, identidade de ativo, switches, SLA, Wi-Fi, IPAM e fluxos NetFlow/IPFIX.",
       "url": "https://www.nexiacore.com.br/",
       "image": "https://www.nexiacore.com.br/assets/og.jpg",
       "screenshot": "https://www.nexiacore.com.br/assets/shots/dashboard-data.png",
@@ -180,7 +180,7 @@
     <a class="nx-brand" href="#topo" aria-label="NexIA Core">
       <img src="assets/brand-mark.png" alt="" width="42" height="42" />
       <span><strong>NexIA Core</strong><small>M3D MULTIDEV</small></span>
-      <em class="nx-version">v1.0.46</em>
+      <em class="nx-version">v1.0.68</em>
     </a>
     <nav class="nx-nav" id="nav" aria-label="Navegação principal">
       <a href="#agente">O Agente</a>
@@ -326,13 +326,13 @@
           <p>O agente responde o que encontrou, o que significa e qual é o próximo passo. Seu time entende sem abrir cinco ferramentas.</p>
           <div class="nx-mini-code"><span>pergunta</span><b>“a internet caiu”</b><span>→</span><b>DNS falhou · 3 evidências</b></div>
         </article>
-        <article class="nx-bento-card"><span class="nx-card-num">02 / L2</span><h3>MAC → porta → VLAN</h3><p>Switches SNMP v2c/v3, GETBULK, classificação de uplink/trunk e correlação MAC → porta → VLAN.</p><div class="nx-tagrow"><span>SNMP</span><span>BRIDGE-MIB</span><span>LLDP</span></div></article>
-        <article class="nx-bento-card"><span class="nx-card-num">03 / ZERO-CONFIG</span><h3>Multi-VLAN sem decorar escopo</h3><p>Interfaces, ARP/ND, DHCP/DNS, rotas, TTL=1 em RFC1918 e AD/LDAP adaptativo.</p><div class="nx-tagrow"><span>L2–L7</span><span>AD/LDAP</span><span>zero-config</span></div></article>
-        <article class="nx-bento-card"><span class="nx-card-num">04 / MEMÓRIA</span><h3>O ativo muda de IP. A história fica.</h3><p>Identidade por MAC/serial, timeline por ativo e incidente, histórico consultável pelo agente.</p><div class="nx-tagrow"><span>timeline</span><span>MAC/serial</span><span>incidentes</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">02 / L2</span><h3>MAC → porta → VLAN</h3><p>Switches SNMP v2c/v3, GETBULK, classificação de uplink/trunk e correlação MAC → porta → VLAN. Base IEEE com 40.620 prefixos OUI.</p><div class="nx-tagrow"><span>SNMP</span><span>OUI IEEE</span><span>BRIDGE-MIB</span><span>LLDP</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">03 / ZERO-CONFIG</span><h3>Multi-VLAN sem decorar escopo</h3><p>Interfaces, ARP/ND, DHCP/DNS, rotas, TTL=1 em RFC1918 e LDAP/AD com conta de serviço, LDAPS, paginação e múltiplos DCs.</p><div class="nx-tagrow"><span>L2–L7</span><span>LDAPS</span><span>paging</span><span>zero-config</span></div></article>
+        <article class="nx-bento-card"><span class="nx-card-num">04 / MEMÓRIA</span><h3>O ativo muda de IP. A história fica.</h3><p>Identidade por MAC, reconciliação entre runs, histórico de mudança de IP e relatórios com redaction para suporte externo.</p><div class="nx-tagrow"><span>MAC</span><span>histórico de IP</span><span>redaction</span></div></article>
         <article class="nx-bento-card"><span class="nx-card-num">05 / PROATIVO</span><h3>O problema chega antes do chamado</h3><p>Wi-Fi, SLA, segurança e topologia viram incidentes com reconhecer, resolver e silenciar.</p><div class="nx-tagrow"><span>SSE</span><span>ack</span><span>silence</span></div></article>
         <article class="nx-bento-card"><span class="nx-card-num">06 / MULTI-SITE</span><h3>Uma operação. Vários sites.</h3><p>Faixas, VLANs, gateways, responsáveis e coletores remotos com contexto de site no agente.</p><div class="nx-tagrow"><span>IPAM</span><span>coletor</span><span>multi-site</span></div></article>
         <article class="nx-bento-card nx-bento-card--wide"><span class="nx-card-num">07 / OPERAÇÃO</span><h3>Do fluxo ao ticket, sem trocar de contexto.</h3><p>NetFlow v5/v9, IPFIX e sFlow v5 com templates/options/sampling; SLA, diff normalizado de configuração, inventário e tickets.</p><div class="nx-tagrow"><span>NetFlow</span><span>IPFIX</span><span>sFlow</span><span>Jira</span><span>GLPI</span><span>ServiceNow</span></div></article>
-        <article class="nx-bento-card nx-bento-card--accent"><span class="nx-card-num">08 / SOBERANIA</span><h3>Seus dados não vão para a nuvem.</h3><p>IA embarcada, biblioteca local, zero telemetria. Roda no PC ou direto do pendrive.</p><div class="nx-tagrow"><span>offline</span><span>DPAPI</span><span>pendrive</span></div></article>
+        <article class="nx-bento-card nx-bento-card--accent"><span class="nx-card-num">08 / SOBERANIA</span><h3>Seus dados não vão para a nuvem.</h3><p>IA embarcada, biblioteca local, zero telemetria e timeout adaptativo por host. Roda no PC ou direto do pendrive.</p><div class="nx-tagrow"><span>local</span><span>DPAPI</span><span>timeout adaptativo</span></div></article>
       </div>
     </div>
   </section>
@@ -374,7 +374,7 @@
         <a class="nx-btn nx-btn--primary nx-btn--lg js-download-trial" href="/api/download">Baixar o trial de 7 dias <svg class="icon"><use href="#i-arrow"/></svg></a>
         <a class="nx-btn nx-btn--ghost" href="#agente-demo">Ver o agente em ação</a>
       </div>
-      <p class="nx-micro">Versão 1.0.46 · Windows 10/11 (~54,5 MB) · operação 100% local e offline.</p>
+      <p class="nx-micro">Versão 1.0.68 · Windows 10/11 (~55,6 MB) · operação 100% local e offline.</p>
     </div>
   </section>
 
@@ -428,7 +428,7 @@
 <dialog class="download-modal" id="downloadModal" aria-labelledby="downloadTitle">
   <div class="download-modal__inner nx-modal">
     <div class="nx-modal__brand">
-      <span class="nx-modal__product"><img src="assets/brand-mark.png" alt="" width="28" height="28" /><strong>NexIA Core</strong><em>v1.0.46</em></span>
+      <span class="nx-modal__product"><img src="assets/brand-mark.png" alt="" width="28" height="28" /><strong>NexIA Core</strong><em>v1.0.68</em></span>
       <span class="nx-modal__by">by <img src="assets/m3d-logo.png" alt="M3D MULTIDEV" width="20" height="20" /><b>M3D MULTIDEV</b></span>
     </div>
     <div class="download-modal__head"><span class="tag">Download do trial</span><button class="download-modal__close" type="button" data-close-download aria-label="Fechar instruções">×</button></div>
@@ -460,7 +460,7 @@
       <img src="assets/m3d-logo.png" alt="M3D MULTIDEV" width="24" height="24" />
       <span>Desenvolvido por <strong>M3D MULTIDEV</strong></span>
     </a>
-    <span class="nx-mono">v1.0.46 · offline · sem telemetria</span>
+    <span class="nx-mono">v1.0.68 · offline · sem telemetria</span>
   </div>
 </footer>
 
