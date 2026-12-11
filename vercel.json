@@ -16,5 +16,10 @@
     "api/download.js": {
       "maxDuration": 10
     }
-  }
+  },
+  "rewrites": [
+    { "source": "/blog", "destination": "https://organic-blog-lovat.vercel.app/blog" },
+    { "source": "/blog/:path*", "destination": "https://organic-blog-lovat.vercel.app/blog/:path*" }
+  ]
 }
+
