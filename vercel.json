@@ -18,8 +18,25 @@
     }
   },
   "rewrites": [
-    { "source": "/blog", "destination": "https://organic-blog-lovat.vercel.app/blog" },
-    { "source": "/blog/:path*", "destination": "https://organic-blog-lovat.vercel.app/blog/:path*" }
+    {
+      "destination": "https://organic-blog-lovat.vercel.app/blog",
+      "source": "/blog"
+    },
+    {
+      "destination": "https://organic-blog-lovat.vercel.app/blog/:path*",
+      "source": "/blog/:path*"
+    },
+    {
+      "destination": "https://organic-blog-lovat.vercel.app/validacao",
+      "source": "/validacao"
+    },
+    {
+      "destination": "https://organic-blog-lovat.vercel.app/validacao/:path*",
+      "source": "/validacao/:path*"
+    },
+    {
+      "destination": "https://organic-blog-lovat.vercel.app/api/leads",
+      "source": "/api/leads"
+    }
   ]
 }
-
